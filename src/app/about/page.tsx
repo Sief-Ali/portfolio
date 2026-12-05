@@ -25,7 +25,7 @@ export default function AboutPage() {
       <SectionHeading
         number="// BIOGRAPHY & PHILOSOPHY"
         title="About Sief Ali"
-        subtitle="A student developer exploring computing from microcontrollers and firmware to full-stack applications."
+        subtitle="A student engineer working across embedded systems, backend development, and full-stack applications."
       />
 
       {/* Main Bio Grid */}
@@ -39,12 +39,6 @@ export default function AboutPage() {
             <p key={idx}>{p}</p>
           ))}
 
-          <p>
-            I do not view myself as a senior software engineer or claim decades of commercial
-            experience. Instead, I am an enthusiastic and dedicated student engineer who enjoys
-            tackling challenging problems, studying foundational computer science and electrical
-            engineering concepts, and applying them in actual working implementations.
-          </p>
         </div>
 
         {/* Profile Card */}
@@ -62,7 +56,7 @@ export default function AboutPage() {
           <div className="text-center">
             <h3 className="font-semibold text-zinc-100">{profile.name}</h3>
             <p className="text-xs font-mono text-zinc-400">
-              Embedded & Full-Stack Developer
+              {profile.tagline}
             </p>
             <p className="text-[11px] font-mono text-zinc-500 mt-1 flex items-center justify-center gap-1">
               <MapPin className="w-3 h-3" />
@@ -115,9 +109,8 @@ export default function AboutPage() {
               Down to the Hardware
             </h3>
             <p className="text-xs text-zinc-400 leading-relaxed">
-              I appreciate understanding registers, timer clocks, ADC sampling times, and interrupt
-              vectors. Writing bare-metal and FreeRTOS firmware teaches resource conservation and
-              deterministic execution.
+              I enjoy working close to the hardware: understanding microcontroller peripherals,
+              reading sensors, controlling outputs, and structuring firmware into understandable modules.
             </p>
           </div>
 
@@ -129,9 +122,9 @@ export default function AboutPage() {
               Disciplined Architectures
             </h3>
             <p className="text-xs text-zinc-400 leading-relaxed">
-              Whether separating MCAL and HAL layers in Embedded C or decoupling database
-              persistence from realtime WebSocket streams, clear abstraction boundaries keep codebases
-              maintainable.
+              I value clear responsibilities between components. That might mean separating
+              low-level drivers from application logic, or building a dedicated API and adapter
+              around a command-line tool.
             </p>
           </div>
 
