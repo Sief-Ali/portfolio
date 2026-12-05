@@ -94,13 +94,13 @@ export default async function HomePage() {
                 <span className="text-zinc-400 font-semibold">Core Stack:</span>
                 <span>Embedded C</span>
                 <span>•</span>
-                <span>ATmega32 / FreeRTOS</span>
+                <span>ATmega32 / ESP32</span>
                 <span>•</span>
                 <span>TypeScript</span>
                 <span>•</span>
                 <span>Next.js / Node.js</span>
                 <span>•</span>
-                <span>PostgreSQL</span>
+                <span>REST APIs</span>
               </div>
             </div>
 
@@ -133,7 +133,7 @@ export default async function HomePage() {
           <SectionHeading
             number="// 01. SPECIALIZATIONS"
             title="What I Work On"
-            subtitle="Engineering across the entire computing stack, connecting deterministic microcontrollers with modern web systems."
+            subtitle="I work across firmware, backend services, and applications—choosing the tools that fit the problem."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
