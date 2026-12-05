@@ -418,8 +418,6 @@ export default async function HomePage() {
               <p className="mt-2 text-xs sm:text-sm text-zinc-300 leading-relaxed max-w-3xl">
                 Recognized for achieving <strong>First Rank Nationwide</strong> in DECI Level 4 —
                 Robotics & Embedded Systems.
-                Distinguished among thousands of student applicants and evaluated on embedded firmware design,
-                microcontroller peripherals, and problem-solving.
               </p>
 
               <div className="mt-4 pt-4 border-t border-amber-950/40 flex flex-wrap items-center justify-between gap-3 text-xs">
@@ -470,9 +468,9 @@ export default async function HomePage() {
                 {profile.about.lead}
               </p>
               <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-                Whether debugging a Timer interrupt on an ATmega32 in SimulIDE or designing
-                a type-safe Express & Next.js monorepo for Taskwarrior, I value understanding
-                how the underlying system functions rather than copy-pasting black-box abstractions.
+                Whether debugging a Timer interrupt on an ATmega32 in SimulIDE or building
+                a Next.js client that communicates with a separate Express API for Taskwarrior,
+                I value understanding how the underlying system functions rather than copy-pasting black-box abstractions.
               </p>
             </div>
             <div className="shrink-0 flex flex-col gap-2 pt-2">
