@@ -180,7 +180,7 @@ export const projects: Project[] = [
     featured: true,
     pinned: false,
     order: 5,
-    status: "Published · Early Development",
+    status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "npm Package", "Child Process", "Taskwarrior CLI"],
     highlights: [
       "Published on npm as `taskwarrior-adapter`, a typed Node.js library for the Taskwarrior CLI",
