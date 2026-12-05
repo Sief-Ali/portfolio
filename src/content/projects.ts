@@ -68,9 +68,9 @@ export const projects: Project[] = [
     slug: "madarek",
     title: "Madarek — مدارِك",
     repoName: "student-management-system",
-    tagline: "A comprehensive student and educational center management platform designed for teachers",
+    tagline: "Client-approved Arabic prototype for student, class, attendance, and exam workflows",
     description:
-      "A modern Arabic desktop and web student management software built for private teachers and educational tutoring centers. Features complete student profiles, class attendance, examination grading, and an intuitive review workflow.",
+      "A React and TypeScript prototype for teachers and tutoring centers, with an RTL Arabic interface for managing students, groups, classes, attendance, and exam records. Data currently uses in-memory mock repositories; persistence and live messaging are not implemented.",
     category: "Product Engineering",
     githubUrl: "https://github.com/Sief-Ali",
     featured: true,
@@ -87,15 +87,15 @@ export const projects: Project[] = [
     ],
     highlights: [
       "Native Right-to-Left (RTL) Arabic user interface tailored for educators and centers",
-      "Comprehensive student profiles, phone contacts, guardian info, and academic history",
+      "Student profiles with contact details and group-placement history",
       "Educational center, grade stage, and group management with historical placement retention",
       "Class session recording with fast attendance logging (Present, Absent, Excused)",
-      "Examination management with custom grading scales, score editing, and result tracking",
-      "Notification review workflow allowing operators to audit student/parent updates before sending",
+      "Exam creation and student score-entry workflows backed by mock repositories",
+      "Demo notification preparation with recipient review and message previews; no messages are sent",
     ],
     image: "/madarek/1.png",
     detailedOverview:
-      "Madarek (مدارِك) addresses a widespread everyday problem for teachers and educational centers: managing student cohorts, daily attendance, exam scores, and parent communication without chaotic spreadsheets or paper notebooks.\n\nMadarek is designed with an intuitive, RTL-first Arabic interface that is comfortable for educators, offering structured group management, attendance tracking, and examination analysis.",
+      "Madarek (مدارِك) is a client-approved prototype for managing students, educational centers, groups, classes, attendance, and exam scores through an RTL-first Arabic interface. The current frontend uses in-memory mock repositories, so records are not yet backed by persistent storage. Its notification flow prepares recipient lists and message previews for review; it does not send WhatsApp or other messages.",
     engineeringDecisions: [
       {
         title: "RTL-First Arabic Design System",
@@ -113,9 +113,9 @@ export const projects: Project[] = [
     slug: "taskwarrior-web",
     title: "Taskwarrior Web",
     repoName: "taskwarrior-web",
-    tagline: "Modern web user interface for the Taskwarrior CLI task management system",
+    tagline: "Next.js client for Taskwarrior through a dedicated REST API",
     description:
-      "A responsive, keyboard-friendly web interface for Taskwarrior built with Next.js and TypeScript, integrating directly with the taskwarrior-api backend.",
+      "A responsive Next.js and TypeScript interface that reads and manages Taskwarrior tasks through the separate taskwarrior-api service.",
     category: "Web Applications",
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-web",
     featured: true,
@@ -124,12 +124,12 @@ export const projects: Project[] = [
     status: "Completed",
     technologies: ["TypeScript", "Next.js", "React", "Tailwind CSS", "REST API", "Taskwarrior"],
     highlights: [
-      "Fluid web interface featuring keyboard shortcuts, tag filtering, priority management, and responsive layouts",
+      "Task list and box layouts, task creation and editing, tag and priority controls, and responsive styling",
       "Seamless communication with the taskwarrior-api backend service",
-      "Real-time task synchronization with local Taskwarrior CLI storage",
+      "Refreshes task data through the API after successful task operations",
     ],
     detailedOverview:
-      "Taskwarrior Web provides a fluid, accessible interface for power users who love Taskwarrior CLI but also want a visual, responsive web dashboard across devices.",
+      "Taskwarrior Web is a browser-based client for Taskwarrior. It communicates with the Taskwarrior API over HTTP; the API runs separately and delegates task operations to the Taskwarrior CLI on its host machine. The client supports task browsing and lifecycle actions, then refreshes its data through the API.",
     engineeringDecisions: [
       {
         title: "Clean Decoupling from the CLI",
@@ -150,7 +150,7 @@ export const projects: Project[] = [
     featured: false,
     pinned: false,
     order: 4,
-    status: "Completed",
+    status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "Express", "REST API", "Taskwarrior"],
     highlights: [
       "RESTful CRUD routes for task retrieval, filtering, creation, and status transitions",
@@ -180,7 +180,7 @@ export const projects: Project[] = [
     featured: true,
     pinned: false,
     order: 5,
-    status: "Completed",
+    status: "Published · Early Development",
     technologies: ["TypeScript", "Node.js", "npm Package", "Child Process", "Taskwarrior CLI"],
     highlights: [
       "Published on npm as `taskwarrior-adapter`, a typed Node.js library for the Taskwarrior CLI",
