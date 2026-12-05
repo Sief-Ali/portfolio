@@ -14,9 +14,9 @@ import { SectionHeading } from "@/components/SectionHeading";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Sief Ali — Student Engineer & Developer",
+  title: "About Sief Ali — High School Student & Tech Enthusiast",
   description:
-    "Learn about Sief Ali's background, engineering philosophy, and cross-disciplinary journey spanning embedded firmware, backend architecture, and full-stack web development.",
+    "Learn about Sief Ali, a high school student ambitious about technology, exploring embedded systems, backend development, and full-stack software through hands-on projects.",
 };
 
 export default function AboutPage() {
@@ -25,7 +25,7 @@ export default function AboutPage() {
       <SectionHeading
         number="// BIOGRAPHY & PHILOSOPHY"
         title="About Sief Ali"
-        subtitle="A student developer exploring computing from microcontrollers and firmware to full-stack applications."
+        subtitle="A high school student ambitious about technology, building projects across embedded systems, backend development, and full-stack applications."
       />
 
       {/* Main Bio Grid */}
@@ -39,12 +39,6 @@ export default function AboutPage() {
             <p key={idx}>{p}</p>
           ))}
 
-          <p>
-            I do not view myself as a senior software engineer or claim decades of commercial
-            experience. Instead, I am an enthusiastic and dedicated student engineer who enjoys
-            tackling challenging problems, studying foundational computer science and electrical
-            engineering concepts, and applying them in actual working implementations.
-          </p>
         </div>
 
         {/* Profile Card */}
@@ -62,7 +56,7 @@ export default function AboutPage() {
           <div className="text-center">
             <h3 className="font-semibold text-zinc-100">{profile.name}</h3>
             <p className="text-xs font-mono text-zinc-400">
-              Embedded & Full-Stack Developer
+              {profile.tagline}
             </p>
             <p className="text-[11px] font-mono text-zinc-500 mt-1 flex items-center justify-center gap-1">
               <MapPin className="w-3 h-3" />
@@ -115,9 +109,8 @@ export default function AboutPage() {
               Down to the Hardware
             </h3>
             <p className="text-xs text-zinc-400 leading-relaxed">
-              I appreciate understanding registers, timer clocks, ADC sampling times, and interrupt
-              vectors. Writing bare-metal and FreeRTOS firmware teaches resource conservation and
-              deterministic execution.
+              I enjoy working close to the hardware: understanding microcontroller peripherals,
+              reading sensors, controlling outputs, and structuring firmware into understandable modules.
             </p>
           </div>
 
@@ -129,9 +122,9 @@ export default function AboutPage() {
               Disciplined Architectures
             </h3>
             <p className="text-xs text-zinc-400 leading-relaxed">
-              Whether separating MCAL and HAL layers in Embedded C or decoupling database
-              persistence from realtime WebSocket streams, clear abstraction boundaries keep codebases
-              maintainable.
+              I value clear responsibilities between components. That might mean separating
+              low-level drivers from application logic, or building a dedicated API and adapter
+              around a command-line tool.
             </p>
           </div>
 
@@ -174,11 +167,11 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">▹</span>
-                <span>Languages: Embedded C, MicroPython</span>
+                <span>Languages: Embedded C</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">▹</span>
-                <span>Real-Time OS: FreeRTOS (tasks, queues, semaphores)</span>
+                <span>Real-Time OS: FreeRTOS task-based embedded applications</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">▹</span>
@@ -198,7 +191,7 @@ export default function AboutPage() {
             <ul className="space-y-1.5 text-xs text-zinc-300">
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
-                <span>Environments: Node.js, Linux, systemd daemons</span>
+                <span>Environments: Node.js, Linux, systemd service management</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
@@ -206,15 +199,15 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
-                <span>Protocols: REST APIs, WebSockets (Socket.IO)</span>
+                <span>Protocols: REST APIs</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
-                <span>Databases: PostgreSQL (relational schemas)</span>
+                <span>Backend work: API design, CLI integration</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
-                <span>Package Ecosystem: Published npm libraries, CLI integrations</span>
+                <span>Package Ecosystem: Published npm package, CLI integrations</span>
               </li>
             </ul>
           </div>
@@ -238,7 +231,7 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-emerald-400">▹</span>
-                <span>Desktop: Tauri cross-platform packaging</span>
+                <span>Desktop: Tauri application integration</span>
               </li>
             </ul>
           </div>
@@ -250,7 +243,7 @@ export default function AboutPage() {
             <ul className="space-y-1.5 text-xs text-zinc-300">
               <li className="flex items-center gap-2">
                 <span className="text-violet-400">▹</span>
-                <span>Version Control: Git, conventional branching, submodule management</span>
+                <span>Version Control: Git, branching workflows, Git submodules</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-violet-400">▹</span>
@@ -258,11 +251,11 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-violet-400">▹</span>
-                <span>Type Safety: Strict TypeScript, parameter validation</span>
+                <span>Type Safety: TypeScript, request and input validation</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-violet-400">▹</span>
-                <span>Documentation: Comprehensive Markdown and circuit diagrams</span>
+                <span>Documentation: Markdown project docs and circuit diagrams</span>
               </li>
             </ul>
           </div>

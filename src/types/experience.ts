@@ -10,14 +10,14 @@ export interface RecognitionItem {
   highlightBadge?: string;
 }
 
-export interface VerifiedCertificate {
+export interface CertificateRecord {
   id: string;
   title: string;
   issuer: string;
   collaborationWith?: string;
   issueDate: string;
-  certificateId: string;
-  verificationUrl: string;
+  certificateId?: string;
+  verificationUrl?: string;
   imagePath: string;
   skills: string[];
   description: string;

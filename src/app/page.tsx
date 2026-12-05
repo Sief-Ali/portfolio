@@ -94,13 +94,13 @@ export default async function HomePage() {
                 <span className="text-zinc-400 font-semibold">Core Stack:</span>
                 <span>Embedded C</span>
                 <span>•</span>
-                <span>ATmega32 / FreeRTOS</span>
+                <span>ATmega32 / ESP32</span>
                 <span>•</span>
                 <span>TypeScript</span>
                 <span>•</span>
                 <span>Next.js / Node.js</span>
                 <span>•</span>
-                <span>PostgreSQL</span>
+                <span>REST APIs</span>
               </div>
             </div>
 
@@ -133,7 +133,7 @@ export default async function HomePage() {
           <SectionHeading
             number="// 01. SPECIALIZATIONS"
             title="What I Work On"
-            subtitle="Engineering across the entire computing stack, connecting deterministic microcontrollers with modern web systems."
+            subtitle="I work across firmware, backend services, and applications—choosing the tools that fit the problem."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -179,7 +179,7 @@ export default async function HomePage() {
               <SectionHeading
                 number="// 02. GITHUB REPOSITORIES"
                 title="Pinned Projects"
-                subtitle="Live repositories retrieved directly from my GitHub profile. Pinned projects reflect active engineering across firmware, CLI tooling, and web architecture."
+                subtitle="Live repositories retrieved directly from my GitHub profile, showing projects across firmware, CLI tooling, and web applications."
                 className="mb-0"
               />
             </div>
@@ -318,7 +318,7 @@ export default async function HomePage() {
                   </span>
                   <span className="text-zinc-600">•</span>
                   <span className="text-xs font-mono bg-violet-950/60 text-violet-300 px-2.5 py-0.5 rounded-full border border-violet-800/50">
-                    Product Engineering
+                    Product Development
                   </span>
                 </div>
 
@@ -418,8 +418,6 @@ export default async function HomePage() {
               <p className="mt-2 text-xs sm:text-sm text-zinc-300 leading-relaxed max-w-3xl">
                 Recognized for achieving <strong>First Rank Nationwide</strong> in DECI Level 4 —
                 Robotics & Embedded Systems.
-                Distinguished among thousands of student applicants and evaluated on embedded firmware design,
-                microcontroller peripherals, and problem-solving.
               </p>
 
               <div className="mt-4 pt-4 border-t border-amber-950/40 flex flex-wrap items-center justify-between gap-3 text-xs">
@@ -464,15 +462,15 @@ export default async function HomePage() {
                 {"// 05. BACKGROUND & MINDSET"}
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-zinc-100">
-                Engineering Across Hardware & Software
+                Curious About Hardware & Software
               </h3>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
                 {profile.about.lead}
               </p>
               <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-                Whether debugging a Timer interrupt on an ATmega32 in SimulIDE or designing
-                a type-safe Express & Next.js monorepo for Taskwarrior, I value understanding
-                how the underlying system functions rather than copy-pasting black-box abstractions.
+                Whether debugging a Timer interrupt on an ATmega32 in SimulIDE or building
+                a Next.js client that communicates with a separate Express API for Taskwarrior,
+                I value understanding how the underlying system functions rather than copy-pasting black-box abstractions.
               </p>
             </div>
             <div className="shrink-0 flex flex-col gap-2 pt-2">

@@ -3,10 +3,10 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { CheckCircle2, ExternalLink, ShieldCheck, X } from "lucide-react";
-import type { VerifiedCertificate } from "@/types/experience";
+import type { CertificateRecord } from "@/types/experience";
 
 interface CertificateCardProps {
-  cert: VerifiedCertificate;
+  cert: CertificateRecord;
 }
 
 export function CertificateCard({ cert }: CertificateCardProps) {
@@ -61,26 +61,32 @@ export function CertificateCard({ cert }: CertificateCardProps) {
           </div>
 
           {/* Cert ID & verification */}
-          <div className="mt-3 pt-3 border-t border-zinc-800/70 text-[11px] font-mono space-y-1">
-            <div className="flex items-center justify-between text-zinc-400">
-              <span className="text-zinc-500">ID:</span>
-              <span className="truncate max-w-[200px] text-zinc-300">{cert.certificateId}</span>
+          {cert.certificateId && (
+            <div className="mt-3 pt-3 border-t border-zinc-800/70 text-[11px] font-mono space-y-1">
+              <div className="flex items-center justify-between text-zinc-400">
+                <span className="text-zinc-500">ID:</span>
+                <span className="truncate max-w-[200px] text-zinc-300">{cert.certificateId}</span>
+              </div>
             </div>
-          </div>
+          )}
         </div>
 
         {/* Verification Link */}
         <div className="mt-4 pt-3 flex items-center justify-between text-xs">
-          <a
-            href={cert.verificationUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition-colors font-medium"
-          >
-            <ShieldCheck className="w-3.5 h-3.5" />
-            <span>Verify Official Record</span>
-            <ExternalLink className="w-3 h-3" />
-          </a>
+          {cert.verificationUrl ? (
+            <a
+              href={cert.verificationUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition-colors font-medium"
+            >
+              <ShieldCheck className="w-3.5 h-3.5" />
+              <span>Verify Official Record</span>
+              <ExternalLink className="w-3 h-3" />
+            </a>
+          ) : (
+            <span className="text-zinc-500">No online verification link</span>
+          )}
           <button
             onClick={() => setModalOpen(true)}
             className="text-zinc-400 hover:text-zinc-200 text-xs"
@@ -103,7 +109,7 @@ export function CertificateCard({ cert }: CertificateCardProps) {
             <div className="flex items-center justify-between pb-3 border-b border-zinc-800">
               <div>
                 <h4 className="font-semibold text-sm text-zinc-100">{cert.title}</h4>
-                <p className="text-xs text-zinc-400 font-mono mt-0.5">ID: {cert.certificateId}</p>
+                {cert.certificateId && <p className="text-xs text-zinc-400 font-mono mt-0.5">ID: {cert.certificateId}</p>}
               </div>
               <button
                 onClick={() => setModalOpen(false)}
@@ -126,15 +132,17 @@ export function CertificateCard({ cert }: CertificateCardProps) {
 
             <div className="flex items-center justify-between pt-2 text-xs text-zinc-400">
               <span>{cert.issuer} • {cert.issueDate}</span>
-              <a
-                href={cert.verificationUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300"
-              >
-                <span>Open Verification Portal</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
+              {cert.verificationUrl && (
+                <a
+                  href={cert.verificationUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300"
+                >
+                  <span>Open Verification Portal</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              )}
             </div>
           </div>
         </div>

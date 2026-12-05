@@ -1,4 +1,4 @@
-import type { RecognitionItem, VerifiedCertificate } from "@/types/experience";
+import type { RecognitionItem, CertificateRecord } from "@/types/experience";
 
 export const recognitions: RecognitionItem[] = [
   {
@@ -9,7 +9,7 @@ export const recognitions: RecognitionItem[] = [
     location: "Egypt",
     category: "Track & Education",
     summary:
-      "Successfully graduated from DECI Level 3 in Robotics & Embedded Systems, mastering foundational microcontroller electronics, sensor integration, and C programming.",
+      "Successfully graduated from DECI Level 3 in Robotics & Embedded Systems, studying foundational microcontroller electronics, sensor integration, and C programming.",
     details: [
       "Graduated from the specialized curriculum managed by Udacity in partnership with Egypt's Ministry of Communications and Information Technology.",
       "Completed hands-on practical milestones in circuit design, sensor reading, and embedded logic.",
@@ -54,7 +54,7 @@ export const recognitions: RecognitionItem[] = [
     location: "Egypt",
     category: "Track & Education",
     summary:
-      "Advanced to the fifth and final level of DECI's engineering curriculum, developing advanced real-time systems and RTOS architectures.",
+      "Advanced to the fifth and final level of DECI's engineering curriculum, continuing project work and study in embedded systems and robotics.",
     details: [
       "Designed embedded projects including the Solar Panel Sun Tracker (SPST) and MetroExpress Ticket Machine.",
       "Continued study in real-time systems, robotics, and embedded engineering.",
@@ -63,15 +63,13 @@ export const recognitions: RecognitionItem[] = [
   },
 ];
 
-export const certificates: VerifiedCertificate[] = [
+export const certificates: CertificateRecord[] = [
   {
     id: "deci-first-rank-l4",
     title: "Certificate of Recognition — 1st Rank Nationwide in DECI Level 4",
     issuer: "Ministry of Communications and Information Technology (MCIT), Egypt",
     collaborationWith: "Digital Egypt Cubs Initiative (DECI) & Udacity",
     issueDate: "October 2025",
-    certificateId: "DECI-B3-L4-RANK-1",
-    verificationUrl: "https://www.udacity.com/certificate/e/cd5c637a-a27d-11ef-8406-f735d362cb58",
     imagePath: "/certificates/1st-rank-deci-l4.jpg",
     skills: ["Embedded Systems", "Robotics", "Microcontrollers", "DECI Level 4", "1st Rank Nationwide"],
     description:
