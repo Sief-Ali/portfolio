@@ -171,7 +171,7 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">▹</span>
-                <span>Real-Time OS: FreeRTOS (tasks, queues, semaphores)</span>
+                <span>Real-Time OS: FreeRTOS task-based firmware</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">▹</span>
@@ -191,7 +191,7 @@ export default function AboutPage() {
             <ul className="space-y-1.5 text-xs text-zinc-300">
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
-                <span>Environments: Node.js, Linux, systemd daemons</span>
+                <span>Environments: Node.js, Linux, systemd services</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
@@ -231,7 +231,7 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-emerald-400">▹</span>
-                <span>Desktop: Tauri cross-platform packaging</span>
+                <span>Desktop: Tauri application integration</span>
               </li>
             </ul>
           </div>
@@ -243,7 +243,7 @@ export default function AboutPage() {
             <ul className="space-y-1.5 text-xs text-zinc-300">
               <li className="flex items-center gap-2">
                 <span className="text-violet-400">▹</span>
-                <span>Version Control: Git, conventional branching, submodule management</span>
+                <span>Version Control: Git, branching workflows, Git submodules</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-violet-400">▹</span>
@@ -251,11 +251,11 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-violet-400">▹</span>
-                <span>Type Safety: Strict TypeScript, parameter validation</span>
+                <span>Type Safety: TypeScript, request and input validation</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-violet-400">▹</span>
-                <span>Documentation: Comprehensive Markdown and circuit diagrams</span>
+                <span>Documentation: Markdown project docs and circuit diagrams</span>
               </li>
             </ul>
           </div>
