@@ -67,12 +67,12 @@ export const projects: Project[] = [
   {
     slug: "madarek",
     title: "Madarek — مدارِك",
-    repoName: "student-management-system",
+    repoName: "student-managment",
     tagline: "Client-approved Arabic prototype for student, class, attendance, and exam workflows",
     description:
       "A React and TypeScript prototype for teachers and tutoring centers, with an RTL Arabic interface for managing students, groups, classes, attendance, and exam records. Data currently uses in-memory mock repositories; persistence and live messaging are not implemented.",
     category: "Product Engineering",
-    githubUrl: "https://github.com/Sief-Ali",
+    githubUrl: "https://github.com/Sief-Ali/student-managment",
     featured: true,
     pinned: false,
     order: 2,
@@ -125,7 +125,7 @@ export const projects: Project[] = [
     technologies: ["TypeScript", "Next.js", "React", "Tailwind CSS", "REST API", "Taskwarrior"],
     highlights: [
       "Task list and box layouts, task creation and editing, tag and priority controls, and responsive styling",
-      "Seamless communication with the taskwarrior-api backend service",
+      "Uses the configured taskwarrior-api service for task reads and mutations",
       "Refreshes task data through the API after successful task operations",
     ],
     detailedOverview:
@@ -185,7 +185,7 @@ export const projects: Project[] = [
     highlights: [
       "Published on npm as `taskwarrior-adapter`, a typed Node.js library for the Taskwarrior CLI",
       "Invokes the Taskwarrior executable with argument arrays rather than shell command strings",
-      "Exports complete TypeScript interfaces for Taskwarrior items, filters, and reports",
+      "Provides typed interfaces for supported task data, filters, and operations",
     ],
     detailedOverview:
       "Instead of writing messy shell scripts to query Taskwarrior, `taskwarrior-adapter` was built and published as a standalone npm library that any developer can import.",
