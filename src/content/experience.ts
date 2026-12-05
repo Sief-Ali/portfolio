@@ -9,7 +9,7 @@ export const recognitions: RecognitionItem[] = [
     location: "Egypt",
     category: "Track & Education",
     summary:
-      "Successfully graduated from DECI Level 3 in Robotics & Embedded Systems, mastering foundational microcontroller electronics, sensor integration, and C programming.",
+      "Successfully graduated from DECI Level 3 in Robotics & Embedded Systems, studying foundational microcontroller electronics, sensor integration, and C programming.",
     details: [
       "Graduated from the specialized curriculum managed by Udacity in partnership with Egypt's Ministry of Communications and Information Technology.",
       "Completed hands-on practical milestones in circuit design, sensor reading, and embedded logic.",
