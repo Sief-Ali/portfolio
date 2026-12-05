@@ -54,8 +54,8 @@
 /* Keep every text utility at or above the 14px readability floor. */
 @layer utilities {
   .text-xs,
-  .text-\\[10px\\],
-  .text-\\[11px\\] {
+  [class~="text-[10px]"],
+  [class~="text-[11px]"] {
     font-size: 0.875rem;
     line-height: 1.25rem;
   }
