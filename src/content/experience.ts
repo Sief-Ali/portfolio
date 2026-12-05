@@ -54,7 +54,7 @@ export const recognitions: RecognitionItem[] = [
     location: "Egypt",
     category: "Track & Education",
     summary:
-      "Advanced to the fifth and final level of DECI's engineering curriculum, developing advanced real-time systems and RTOS architectures.",
+      "Advanced to the fifth and final level of DECI's engineering curriculum, continuing project work and study in embedded systems and robotics.",
     details: [
       "Designed embedded projects including the Solar Panel Sun Tracker (SPST) and MetroExpress Ticket Machine.",
       "Continued study in real-time systems, robotics, and embedded engineering.",
