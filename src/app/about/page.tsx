@@ -14,9 +14,9 @@ import { SectionHeading } from "@/components/SectionHeading";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Sief Ali — Student Engineer & Developer",
+  title: "About Sief Ali — High School Student & Tech Enthusiast",
   description:
-    "Learn about Sief Ali's background, engineering philosophy, and cross-disciplinary journey spanning embedded firmware, backend architecture, and full-stack web development.",
+    "Learn about Sief Ali, a high school student ambitious about technology, exploring embedded systems, backend development, and full-stack software through hands-on projects.",
 };
 
 export default function AboutPage() {
@@ -25,7 +25,7 @@ export default function AboutPage() {
       <SectionHeading
         number="// BIOGRAPHY & PHILOSOPHY"
         title="About Sief Ali"
-        subtitle="A student engineer working across embedded systems, backend development, and full-stack applications."
+        subtitle="A high school student ambitious about technology, building projects across embedded systems, backend development, and full-stack applications."
       />
 
       {/* Main Bio Grid */}
