@@ -167,7 +167,7 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">▹</span>
-                <span>Languages: Embedded C, MicroPython</span>
+                <span>Languages: Embedded C</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">▹</span>
@@ -199,11 +199,11 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
-                <span>Protocols: REST APIs, WebSockets (Socket.IO)</span>
+                <span>Protocols: REST APIs</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
-                <span>Databases: PostgreSQL (relational schemas)</span>
+                <span>Backend work: API design, CLI integration</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
