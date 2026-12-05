@@ -38,7 +38,7 @@ export const profile = {
       title: "Full-Stack Products",
       description:
         "Web applications built with React and Next.js, with attention to maintainable structure, clear state, and usable interfaces.",
-      technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vite", "RTL/i18n"],
+      technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vite", "RTL Arabic UI"],
     },
   ],
 };
