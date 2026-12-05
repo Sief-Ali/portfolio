@@ -171,7 +171,7 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">▹</span>
-                <span>Real-Time OS: FreeRTOS task-based firmware</span>
+                <span>Real-Time OS: FreeRTOS task-based embedded applications</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-amber-400">▹</span>
@@ -191,7 +191,7 @@ export default function AboutPage() {
             <ul className="space-y-1.5 text-xs text-zinc-300">
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
-                <span>Environments: Node.js, Linux, systemd services</span>
+                <span>Environments: Node.js, Linux, systemd service management</span>
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
@@ -207,7 +207,7 @@ export default function AboutPage() {
               </li>
               <li className="flex items-center gap-2">
                 <span className="text-cyan-400">▹</span>
-                <span>Package Ecosystem: Published npm libraries, CLI integrations</span>
+                <span>Package Ecosystem: Published npm package, CLI integrations</span>
               </li>
             </ul>
           </div>
