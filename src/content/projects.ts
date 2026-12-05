@@ -173,7 +173,7 @@ export const projects: Project[] = [
     repoName: "taskwarrior-adapter",
     tagline: "Typed Node.js adapter for Taskwarrior CLI — published on npm",
     description:
-      "A small, independently published npm package providing a typed programmatic API over the Taskwarrior CLI with safe subprocess execution and JSON stream parsing.",
+      "A typed Node.js library for reading and modifying Taskwarrior tasks through its command-line interface, using machine-readable output and argument-array process execution.",
     category: "Backend & Systems",
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-adapter",
     npmUrl: "https://www.npmjs.com/package/taskwarrior-adapter",
@@ -183,8 +183,8 @@ export const projects: Project[] = [
     status: "Completed",
     technologies: ["TypeScript", "Node.js", "npm Package", "Child Process", "Taskwarrior CLI"],
     highlights: [
-      "Published as a reusable open-source library on npm (`taskwarrior-adapter`)",
-      "Safe parameterized command invocation preventing arbitrary shell injection",
+      "Published on npm as `taskwarrior-adapter`, a typed Node.js library for the Taskwarrior CLI",
+      "Invokes the Taskwarrior executable with argument arrays rather than shell command strings",
       "Exports complete TypeScript interfaces for Taskwarrior items, filters, and reports",
     ],
     detailedOverview:
@@ -193,7 +193,7 @@ export const projects: Project[] = [
       {
         title: "Standalone Open Source Packaging",
         rationale:
-          "Published independently to npm so that Discord bots, CLI tools, and web dashboards can reuse the same battle-tested execution layer.",
+          "Published independently on npm so Node.js applications, scripts, and backend services can reuse the same typed Taskwarrior integration.",
       },
     ],
   },
@@ -221,11 +221,11 @@ export const projects: Project[] = [
       "UART",
     ],
     highlights: [
-      "Rigorous Finite State Machine (Idle, Destination Selection, Quantity Input, Payment, Dispense, Cancel)",
-      "Continuous analog sampling using ADC potentiometer to dynamically select ticket counts",
-      "Hardware timer-based inactivity timeout returning the terminal to Idle if abandoned",
-      "External interrupt (INT0) for immediate emergency cancellation and state rollback",
-      "UART audit logger recording transactions, state transitions, and cancellation events",
+      "Finite State Machine coordinating the ticket machine interaction flow",
+      "ADC-based ticket quantity selection using a potentiometer",
+      "Hardware timer-based inactivity timeout",
+      "External interrupt handling for emergency cancellation",
+      "UART maintenance and event logging at 9600 baud",
     ],
     hardware: {
       mcu: "ATmega32",
@@ -241,7 +241,7 @@ export const projects: Project[] = [
     },
     circuitImage: "/images/projects/metro-express-circuit.png",
     detailedOverview:
-      "MetroExpress simulates a self-service railway ticket machine. Developed for DECI Level 5, the firmware emphasizes reliable user interaction through embedded peripherals. The software is organized into distinct sub-modules (App, Controller, Passenger Interface, Logger) built on top of MCAL register drivers.\n\nIt features deterministic state management via an FSM, ensuring that passenger actions (destination button presses, quantity adjustment, payment confirmation, or cancellations) only execute when valid for the current state.",
+      "MetroExpress is an ATmega32 ticket-machine simulation developed for DECI Level 5 and run in SimulIDE. Its firmware is organized into application, controller, passenger-interface, and logger modules, with an FSM coordinating the interaction flow. It uses an ADC input for ticket quantity selection, external interrupt handling for emergency cancellation, a hardware timer for inactivity timeout, and UART for maintenance logging.",
     engineeringDecisions: [
       {
         title: "Deterministic Finite State Machine (FSM)",
