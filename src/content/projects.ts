@@ -5,9 +5,9 @@ export const projects: Project[] = [
     slug: "spst",
     title: "SPST — Solar Panel Sun Tracker",
     repoName: "spst",
-    tagline: "FreeRTOS-driven dual-axis sun tracking firmware on ATmega32 with sensor fault protection",
+    tagline: "FreeRTOS-based solar tracking firmware for ATmega32 with timed cloud hold and sensor fault handling",
     description:
-      "A complete embedded systems project developed for DECI Level 5 simulating an automated solar panel tracker using an ATmega32 microcontroller, layered MCAL/HAL drivers, and FreeRTOS multitasking.",
+      "An ATmega32 solar panel tracker simulation built with layered MCAL/HAL drivers and FreeRTOS tasks for sensor sampling, control, and display.",
     category: "Embedded Systems & Robotics",
     githubUrl: "https://github.com/Sief-Ali/spst",
     featured: true,
@@ -26,26 +26,26 @@ export const projects: Project[] = [
     ],
     highlights: [
       "Layered MCAL (Microcontroller Abstraction Layer) and HAL (Hardware Abstraction Layer) architecture",
-      "Differential dual-LDR light tracking with hysteresis deadbands to eliminate servo jitter",
-      "Autonomous night parking: parks the solar panel at east-facing baseline upon prolonged darkness",
-      "Cloud detection and hold behavior to avoid erratic hunting under overcast skies",
-      "Sensor fault diagnosis detecting disconnected or shorted LDRs with safe fallback states",
-      "UART diagnostic telemetry streaming real-time tracking states at 9600 baud (8N1)",
+      "Compares two LDR readings and uses a configurable dead-band to avoid unnecessary servo movement",
+      "Time-based night parking that moves the panel to its configured east-facing park angle",
+      "Timed low-light detection with separate entry and exit thresholds; holds the panel until the exit threshold is reached",
+      "Checks LDR readings against configured valid ADC bounds and enters a fault state when either reading is invalid",
+      "UART event logging for system messages and state transitions at 9600 baud",
     ],
     hardware: {
       mcu: "ATmega32 (8-bit AVR RISC)",
       peripherals: [
-        "ADC (10-bit differential sampling for LDRs)",
+        "ADC (10-bit readings from the two LDR inputs)",
         "Timer1 (16-bit Fast PWM for Servo control)",
         "USART (System telemetry and state logging)",
         "GPIO (Status LEDs and limit feedback)",
       ],
       simulation: "SimulIDE v1.1 circuit with simulated LDR voltage dividers and servo response",
-      architectureType: "Layered Driver Stack + FreeRTOS Preemptive Tasks",
+      architectureType: "Layered MCAL/HAL architecture with FreeRTOS Sensor, Control, and Display tasks",
     },
     circuitImage: "/images/projects/spst-circuit.png",
     detailedOverview:
-      "Solar Panel Sun Tracker (SPST) is an embedded firmware application created for the Digital Egypt Cubs Initiative (DECI) Level 5. The project simulates an automated solar panel tracker on an ATmega32 microcontroller. Rather than simply driving a servo based on raw sensor thresholds, SPST is engineered with a strict layered architecture: separating low-level register manipulation (MCAL) from device peripherals (HAL) and high-level tracking logic (App).\n\nThe firmware uses FreeRTOS tasks to concurrently handle sensor sampling, position calculation, fault detection, and telemetry without blocking the microcontroller or missing real-time deadlines.",
+      "Solar Panel Sun Tracker (SPST) is an embedded firmware project developed for the Digital Egypt Cubs Initiative (DECI) Level 5. It simulates a servo-based solar panel tracker on an ATmega32, using two LDR inputs to determine which direction receives stronger light. The code separates register-level MCAL drivers, hardware-facing HAL modules, and application logic.\n\nFreeRTOS coordinates three tasks: periodic LDR sampling, control-state updates and panel commands, and display/RTC monitoring. The controller includes a configurable dead-band, timed low-light hold, time-based night parking, and a fault state for LDR readings outside its accepted ADC range.",
     engineeringDecisions: [
       {
         title: "Layered MCAL and HAL Abstraction",
@@ -55,12 +55,12 @@ export const projects: Project[] = [
       {
         title: "Hysteresis Deadbands & Cloud Hold Logic",
         rationale:
-          "Small illumination fluctuations often cause continuous servo jitter, wearing out mechanical actuators. SPST enforces a configurable ADC deadband and detects cloud cover (diffuse light where both LDRs drop below a threshold), freezing servo orientation until direct sunlight returns.",
+          "The tracker compares the two LDR readings and only changes direction when their difference exceeds a configurable dead-band. Separately, the controller enters a hold state when the average light level remains below its configured entry threshold for the confirmation period, and resumes when the exit threshold is reached.",
       },
       {
         title: "Fault Tolerant State Machine",
         rationale:
-          "If either LDR produces an out-of-bounds voltage (indicating a broken wire or shorted sensor), the system triggers a fault state, illuminates a diagnostic LED, logs the anomaly over UART, and locks the panel in a safe position.",
+          "If either LDR reading falls outside the accepted ADC range, the controller enters a fault state. The control task holds the current panel angle and the display task indicates the fault state.",
       },
     ],
   },
