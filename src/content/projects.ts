@@ -188,7 +188,7 @@ export const projects: Project[] = [
       "Provides typed interfaces for supported task data, filters, and operations",
     ],
     detailedOverview:
-      "Instead of writing messy shell scripts to query Taskwarrior, `taskwarrior-adapter` was built and published as a standalone npm library that any developer can import.",
+      "`taskwarrior-adapter` is a published npm library that exposes Taskwarrior CLI operations through a typed asynchronous Node.js API.",
     engineeringDecisions: [
       {
         title: "Standalone Open Source Packaging",
@@ -259,9 +259,9 @@ export const projects: Project[] = [
     slug: "sensor-robot",
     title: "Sensor Robot",
     repoName: "sensor-robot",
-    tagline: "Autonomous obstacle avoidance and orientation sensing robot built on ESP32 & MicroPython",
+    tagline: "ESP32 robot with ultrasonic distance measurement, stepper movement, and tilt detection (MicroPython)",
     description:
-      "An autonomous mobile robot using an ESP32 microcontroller programmed in MicroPython. Integrates ultrasonic distance measurement, dual stepper motors, tilt sensing via accelerometer, and OLED status visualization.",
+      "An ESP32 robot programmed in MicroPython. It measures distance with an ultrasonic sensor, drives two stepper motors, detects tilt with an accelerometer, and displays status on an OLED.",
     category: "Embedded Systems & Robotics",
     githubUrl: "https://github.com/Sief-Ali/sensor-robot",
     featured: true,
@@ -277,34 +277,34 @@ export const projects: Project[] = [
       "Stepper Motors",
     ],
     highlights: [
-      "Autonomous obstacle detection and clearance calculation via ultrasonic sonar sensor",
-      "Precision dual stepper motor trajectory control for exact wheel rotation and angles",
-      "Accelerometer tilt and pitch monitoring to identify inclines, drops, or tip-over hazards",
-      "Real-time visual telemetry and status feedback displayed on an I2C SSD1306 OLED screen",
-      "Buzzer and multi-LED diagnostic signals for state changes and collision warnings",
+      "Measures distance with an HC-SR04 ultrasonic sensor and displays the reading with the calculated motor steps",
+      "Drives two stepper motors through A4988 drivers to move the robot according to the measured distance",
+      "Detects tilt using the MPU6050 accelerometer and stops movement when the configured threshold is crossed",
+      "Displays distance, calculated steps, and movement status on an SSD1306 OLED screen",
+      "Uses a buzzer and LED to signal startup, tilt detection, and successful movement",
     ],
     hardware: {
-      mcu: "ESP32 (Dual-core 32-bit Xtensa)",
+      mcu: "ESP32 Dev Module",
       peripherals: [
-        "HC-SR04 (Ultrasonic distance sensor with microsecond pulse timing)",
-        "MPU6050 (6-axis accelerometer/gyroscope over I2C)",
+        "HC-SR04 ultrasonic distance sensor",
+        "MPU6050 accelerometer over I2C",
         "SSD1306 (128x64 OLED graphic display over I2C)",
-        "ULN2003 / 28BYJ-48 (Stepper motor drivers and 4-phase motors)",
+        "A4988 stepper motor drivers and two stepper motors",
       ],
-      architectureType: "Non-blocking event loop in MicroPython",
+      architectureType: "Modular MicroPython program with separate sensor, motor, display, and buzzer modules",
     },
     detailedOverview:
-      "Sensor Robot demonstrates the combination of electromechanical actuators with sensor fusion. Running on an ESP32 with MicroPython, the robot scans its surroundings with an ultrasonic distance transducer, calculates navigation headings, and drives stepper motors for precise positional movement.",
+      "Sensor Robot is an ESP32 project programmed in MicroPython. After the start button is pressed, it measures distance with an ultrasonic sensor, displays the distance and calculated motor steps, and drives the two stepper motors. The MPU6050 monitors tilt while the robot is moving; when the configured threshold is crossed, movement stops and the robot signals the condition with its LED, buzzer, and OLED display.",
     engineeringDecisions: [
       {
-        title: "MicroPython for Rapid Hardware Prototyping",
+        title: "Separating Hardware Functions into Modules",
         rationale:
-          "MicroPython enabled rapid iterative tuning of the obstacle-avoidance algorithm, sensor calibration curves, and OLED layout rendering.",
+          "The project separates the main control logic from modules for ultrasonic distance measurement, stepper motor control, OLED output, buzzer signals, and MPU6050 readings.",
       },
       {
-        title: "Precise Stepper Control vs. Open-loop DC Motors",
+        title: "Tilt Detection During Movement",
         rationale:
-          "Stepper motors allow exact step counting and repeatable 90-degree spin turns in indoor mapping tests.",
+          "The MPU6050 reading is checked while the robot is moving. A tilt condition stops the motors and triggers visual and audible feedback.",
       },
     ],
   },
