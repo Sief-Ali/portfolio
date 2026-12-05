@@ -50,7 +50,7 @@ export const projects: Project[] = [
       {
         title: "Layered MCAL and HAL Abstraction",
         rationale:
-          "Register writes to ADMUX, ADCSRA, and TCCR1A are encapsulated inside MCAL drivers. High-level tracking logic operates purely on abstract sensor lux readings and degree angles, allowing the firmware to be ported or simulated without changing business logic.",
+          "Register writes to ADMUX, ADCSRA, and TCCR1A are encapsulated inside MCAL drivers. The tracking logic works with sensor readings and panel-angle values through higher-level interfaces rather than handling register operations directly.",
       },
       {
         title: "Hysteresis Deadbands & Cloud Hold Logic",
@@ -272,7 +272,7 @@ export const projects: Project[] = [
       "MicroPython",
       "ESP32",
       "Robotics",
-      "I2C / SPI",
+      "I2C",
       "Sensors & Actuators",
       "Stepper Motors",
     ],
