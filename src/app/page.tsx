@@ -179,7 +179,7 @@ export default async function HomePage() {
               <SectionHeading
                 number="// 02. GITHUB REPOSITORIES"
                 title="Pinned Projects"
-                subtitle="Live repositories retrieved directly from my GitHub profile. Pinned projects reflect active engineering across firmware, CLI tooling, and web architecture."
+                subtitle="Live repositories retrieved directly from my GitHub profile, showing projects across firmware, CLI tooling, and web applications."
                 className="mb-0"
               />
             </div>
@@ -318,7 +318,7 @@ export default async function HomePage() {
                   </span>
                   <span className="text-zinc-600">•</span>
                   <span className="text-xs font-mono bg-violet-950/60 text-violet-300 px-2.5 py-0.5 rounded-full border border-violet-800/50">
-                    Product Engineering
+                    Product Development
                   </span>
                 </div>
 
@@ -462,7 +462,7 @@ export default async function HomePage() {
                 {"// 05. BACKGROUND & MINDSET"}
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-zinc-100">
-                Engineering Across Hardware & Software
+                Curious About Hardware & Software
               </h3>
               <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
                 {profile.about.lead}
