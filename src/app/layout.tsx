@@ -86,39 +86,84 @@ export const metadata: Metadata = {
   },
 };
 
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: profile.name,
-  url: SITE_URL,
-  image: new URL(profile.avatarUrl, SITE_URL).toString(),
-  description: siteDescription,
-  sameAs: [profile.githubUrl, profile.linkedInUrl],
-  address: {
-    "@type": "PostalAddress",
-    addressCountry: "EG",
-  },
-  knowsAbout: [
-    "Embedded systems",
-    "Microcontroller firmware",
-    "Embedded C",
-    "Robotics",
-    "Backend development",
-    "Full-stack web development",
-  ],
-};
+const personId = `${SITE_URL}/#person`;
+const websiteId = `${SITE_URL}/#website`;
+const homepageId = `${SITE_URL}/#webpage`;
 
-const websiteSchema = {
+const structuredDataSchema = {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: "Sief Ali Portfolio",
-  url: SITE_URL,
-  description: siteDescription,
-  author: {
-    "@type": "Person",
-    name: profile.name,
-    url: SITE_URL,
-  },
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": websiteId,
+      name: "Sief Ali",
+      alternateName: "Sief Ali Portfolio",
+      url: `${SITE_URL}/`,
+      description: siteDescription,
+      inLanguage: "en",
+      publisher: {
+        "@id": personId,
+      },
+    },
+    {
+      "@type": "WebPage",
+      "@id": homepageId,
+      url: `${SITE_URL}/`,
+      name: "Sief Ali — From Microcontrollers to Software Products",
+      description: siteDescription,
+      inLanguage: "en",
+      isPartOf: {
+        "@id": websiteId,
+      },
+      about: {
+        "@id": personId,
+      },
+      mainEntity: {
+        "@id": personId,
+      },
+    },
+    {
+      "@type": "Person",
+      "@id": personId,
+      name: profile.name,
+      url: `${SITE_URL}/`,
+      image: new URL(profile.avatarUrl, SITE_URL).toString(),
+      description: siteDescription,
+      sameAs: [profile.githubUrl, profile.linkedInUrl],
+      address: {
+        "@type": "PostalAddress",
+        addressCountry: {
+          "@type": "Country",
+          name: "Egypt",
+        },
+      },
+      knowsAbout: [
+        "Embedded systems",
+        "Microcontroller firmware",
+        "Embedded C",
+        "ATmega32",
+        "ESP32",
+        "FreeRTOS",
+        "MicroPython",
+        "Robotics",
+        "Backend development",
+        "Node.js",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Full-stack web development",
+      ],
+      affiliation: {
+        "@type": "Organization",
+        name: "Digital Egypt Cubs Initiative (DECI)",
+      },
+      award:
+        "First Rank Nationwide Recognition — DECI Level 4 (Batch 3), Robotics & Embedded Systems",
+      mainEntityOfPage: {
+        "@id": homepageId,
+      },
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -146,11 +191,7 @@ export default function RootLayout({
         <Analytics />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredDataSchema) }}
         />
       </body>
     </html>
