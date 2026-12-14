@@ -29,6 +29,7 @@ export default function AboutPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-16">
       <SectionHeading
+        as="h1"
         number="// BIOGRAPHY & PHILOSOPHY"
         title="About Sief Ali"
         subtitle="A high school student ambitious about technology, building projects across embedded systems, backend development, and full-stack applications."
