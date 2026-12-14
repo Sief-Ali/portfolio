@@ -96,12 +96,12 @@ export function Header() {
         </div>
       </div>
 
-      {mobileMenuOpen && (
-        <nav
-          id="mobile-primary-navigation"
-          aria-label="Mobile primary navigation"
-          className="md:hidden border-b border-zinc-800 bg-zinc-950 px-4 pt-2 pb-4 space-y-1"
-        >
+      <nav
+        id="mobile-primary-navigation"
+        aria-label="Mobile primary navigation"
+        hidden={!mobileMenuOpen}
+        className="md:hidden border-b border-zinc-800 bg-zinc-950 px-4 pt-2 pb-4 space-y-1"
+      >
           {NAV_ITEMS.map((item) => {
             const isActive =
               item.href === "/"
@@ -123,8 +123,7 @@ export function Header() {
               </Link>
             );
           })}
-        </nav>
-      )}
+      </nav>
     </header>
   );
 }
