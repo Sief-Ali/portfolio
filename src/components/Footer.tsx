@@ -29,7 +29,7 @@ export function Footer() {
             </div>
           </div>
 
-          <div>
+          <nav aria-label="Footer navigation">
             <h4 className="text-xs font-mono uppercase tracking-wider text-zinc-400 font-semibold mb-3">
               Navigation
             </h4>
@@ -60,9 +60,9 @@ export function Footer() {
                 </Link>
               </li>
             </ul>
-          </div>
+          </nav>
 
-          <div>
+          <nav aria-label="Social and contact links">
             <h4 className="text-xs font-mono uppercase tracking-wider text-zinc-400 font-semibold mb-3">
               Connect
             </h4>
@@ -106,7 +106,7 @@ export function Footer() {
                 </Link>
               </li>
             </ul>
-          </div>
+          </nav>
         </div>
 
         <div className="mt-12 pt-6 border-t border-zinc-900 flex flex-col sm:flex-row items-center justify-between text-[11px] text-zinc-500 gap-4">
