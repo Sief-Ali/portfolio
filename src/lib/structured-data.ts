@@ -20,6 +20,7 @@ const personEntity = {
   sameAs: [profile.githubUrl, profile.linkedInUrl],
   address: {
     "@type": "PostalAddress",
+    addressLocality: "Cairo",
     addressCountry: {
       "@type": "Country",
       name: "Egypt",
