@@ -21,6 +21,7 @@ export default function ExperiencePage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-16">
       <SectionHeading
+        as="h1"
         number="// HONORS & CREDENTIALS"
         title="Education, Experience & Recognition"
         subtitle="National competition rankings, engineering track milestones in DECI, and verified academic programming certifications."
