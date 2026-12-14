@@ -21,6 +21,7 @@ export default function ContactPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-12">
       <SectionHeading
+        as="h1"
         number="// GET IN TOUCH"
         title="Contact & Online Presence"
         subtitle="Connect regarding embedded systems, backend architecture, open-source projects, or collaboration opportunities."
