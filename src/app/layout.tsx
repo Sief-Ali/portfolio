@@ -4,7 +4,7 @@ import { Space_Grotesk, Manrope, DM_Mono } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SITE_URL } from "@/lib/site";
-import { profile } from "@/content/profile";
+import { siteDescription } from "@/lib/structured-data";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -25,9 +25,6 @@ const dmMono = DM_Mono({
   weight: ["400", "500"],
   display: "swap",
 });
-
-const siteDescription =
-  "I'm Sief Ali, a high school student ambitious about technology. I build projects across embedded systems, microcontroller firmware, backend development, and full-stack software.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -86,86 +83,6 @@ export const metadata: Metadata = {
   },
 };
 
-const personId = `${SITE_URL}/#person`;
-const websiteId = `${SITE_URL}/#website`;
-const homepageId = `${SITE_URL}/#webpage`;
-
-const structuredDataSchema = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": websiteId,
-      name: "Sief Ali",
-      alternateName: "Sief Ali Portfolio",
-      url: `${SITE_URL}/`,
-      description: siteDescription,
-      inLanguage: "en",
-      publisher: {
-        "@id": personId,
-      },
-    },
-    {
-      "@type": "WebPage",
-      "@id": homepageId,
-      url: `${SITE_URL}/`,
-      name: "Sief Ali — From Microcontrollers to Software Products",
-      description: siteDescription,
-      inLanguage: "en",
-      isPartOf: {
-        "@id": websiteId,
-      },
-      about: {
-        "@id": personId,
-      },
-      mainEntity: {
-        "@id": personId,
-      },
-    },
-    {
-      "@type": "Person",
-      "@id": personId,
-      name: profile.name,
-      url: `${SITE_URL}/`,
-      image: new URL(profile.avatarUrl, SITE_URL).toString(),
-      description: siteDescription,
-      sameAs: [profile.githubUrl, profile.linkedInUrl],
-      address: {
-        "@type": "PostalAddress",
-        addressCountry: {
-          "@type": "Country",
-          name: "Egypt",
-        },
-      },
-      knowsAbout: [
-        "Embedded systems",
-        "Microcontroller firmware",
-        "Embedded C",
-        "ATmega32",
-        "ESP32",
-        "FreeRTOS",
-        "MicroPython",
-        "Robotics",
-        "Backend development",
-        "Node.js",
-        "TypeScript",
-        "React",
-        "Next.js",
-        "Full-stack web development",
-      ],
-      affiliation: {
-        "@type": "Organization",
-        name: "Digital Egypt Cubs Initiative (DECI)",
-      },
-      award:
-        "First Rank Nationwide Recognition — DECI Level 4 (Batch 3), Robotics & Embedded Systems",
-      mainEntityOfPage: {
-        "@id": homepageId,
-      },
-    },
-  ],
-};
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -189,10 +106,6 @@ export default function RootLayout({
         </main>
         <Footer />
         <Analytics />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredDataSchema) }}
-        />
       </body>
     </html>
   );
