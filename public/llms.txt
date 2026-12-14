@@ -1,0 +1,32 @@
+# Sief Ali
+
+> Sief Ali is a high school student in Egypt who is ambitious about technology and builds projects across embedded systems, robotics, backend development, and full-stack software.
+
+## About
+
+This website is the personal portfolio of Sief Ali. It documents practical projects, technical interests, and learning across microcontroller firmware and software products. Sief is completing the Digital Egypt Cubs Initiative (DECI) Embedded Systems & Robotics track.
+
+The portfolio focuses on real project work and technical explanations. It does not present Sief as a professional engineer.
+
+## Main pages
+
+- [Home](https://sief.is-a.dev/): Introduction and featured work.
+- [Projects](https://sief.is-a.dev/projects): Index of embedded, backend, and software projects.
+- [About](https://sief.is-a.dev/about): Background, interests, and technical skills.
+- [Experience & Awards](https://sief.is-a.dev/experience): Education, initiative participation, and recognition.
+- [Contact](https://sief.is-a.dev/contact): Public contact details and professional profiles.
+
+## Project pages
+
+- [SPST — Solar Panel Sun Tracker](https://sief.is-a.dev/projects/spst): ATmega32 firmware using layered MCAL/HAL drivers and FreeRTOS.
+- [Madarek — مدارِك](https://sief.is-a.dev/projects/madarek): Arabic-first student-management software for teachers and educational centers.
+- [Taskwarrior Web](https://sief.is-a.dev/projects/taskwarrior-web): Next.js client for Taskwarrior through a separate REST API.
+- [Taskwarrior API](https://sief.is-a.dev/projects/taskwarrior-api): Express and TypeScript REST API for Taskwarrior.
+- [Taskwarrior Adapter](https://sief.is-a.dev/projects/taskwarrior-adapter): Published typed Node.js adapter for the Taskwarrior CLI.
+- [MetroExpress — Ticket Machine](https://sief.is-a.dev/projects/metro-express): ATmega32 ticket-machine simulation using a finite state machine.
+- [Sensor Robot](https://sief.is-a.dev/projects/sensor-robot): ESP32 robotics project programmed in MicroPython.
+
+## Public profiles
+
+- [GitHub](https://github.com/Sief-Ali)
+- [LinkedIn](https://www.linkedin.com/in/sief-ali-480968254/)
