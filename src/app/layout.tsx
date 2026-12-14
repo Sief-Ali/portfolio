@@ -4,7 +4,7 @@ import { Space_Grotesk, Manrope, DM_Mono } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SITE_URL } from "@/lib/site";
-import { profile } from "@/content/profile";
+import { siteDescription } from "@/lib/structured-data";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -25,9 +25,6 @@ const dmMono = DM_Mono({
   weight: ["400", "500"],
   display: "swap",
 });
-
-const siteDescription =
-  "I'm Sief Ali, a high school student ambitious about technology. I build projects across embedded systems, microcontroller firmware, backend development, and full-stack software.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -86,41 +83,6 @@ export const metadata: Metadata = {
   },
 };
 
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: profile.name,
-  url: SITE_URL,
-  image: new URL(profile.avatarUrl, SITE_URL).toString(),
-  description: siteDescription,
-  sameAs: [profile.githubUrl, profile.linkedInUrl],
-  address: {
-    "@type": "PostalAddress",
-    addressCountry: "EG",
-  },
-  knowsAbout: [
-    "Embedded systems",
-    "Microcontroller firmware",
-    "Embedded C",
-    "Robotics",
-    "Backend development",
-    "Full-stack web development",
-  ],
-};
-
-const websiteSchema = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: "Sief Ali Portfolio",
-  url: SITE_URL,
-  description: siteDescription,
-  author: {
-    "@type": "Person",
-    name: profile.name,
-    url: SITE_URL,
-  },
-};
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -144,14 +106,6 @@ export default function RootLayout({
         </main>
         <Footer />
         <Analytics />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
-        />
       </body>
     </html>
   );

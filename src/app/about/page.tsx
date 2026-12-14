@@ -12,6 +12,7 @@ import { GithubIcon } from "@/components/GithubIcon";
 import { profile } from "@/content/profile";
 import { SectionHeading } from "@/components/SectionHeading";
 import type { Metadata } from "next";
+import { aboutProfileStructuredData } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "About Sief Ali — Student Developer",
@@ -28,6 +29,10 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutProfileStructuredData) }}
+      />
       <SectionHeading
         as="h1"
         number="// BIOGRAPHY & PHILOSOPHY"

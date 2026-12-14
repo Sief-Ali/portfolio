@@ -21,6 +21,7 @@ import { getPinnedProjects } from "@/lib/github";
 import { SectionHeading } from "@/components/SectionHeading";
 import { CategoryBadge } from "@/components/CategoryBadge";
 import { CertificateCard } from "@/components/CertificateCard";
+import { homepageStructuredData } from "@/lib/structured-data";
 
 export const revalidate = 3600; // revalidate GitHub integration every hour
 
@@ -33,6 +34,10 @@ export default async function HomePage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homepageStructuredData) }}
+      />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-24">
         {/* HERO SECTION */}
         <section className="relative pt-4 sm:pt-10">
