@@ -91,6 +91,12 @@
     font-size: 0.875rem;
     line-height: 1.25rem;
   }
+
+  /* Zinc 500/600 are too dim for normal-sized text on the portfolio's dark surfaces. */
+  .text-zinc-500,
+  .text-zinc-600 {
+    color: #92929c;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
