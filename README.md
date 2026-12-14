@@ -6,12 +6,12 @@ A personal portfolio showcasing my work across embedded systems, robotics, backe
 
 ## About
 
-This portfolio brings together projects and milestones spanning firmware and web software. It includes detailed project pages, a dedicated case study for **Madarek — مدارِك**, DECI education and recognition, certificates, and contact links.
+This portfolio brings together projects and milestones spanning firmware and web software. It includes detailed project pages, a software product page for **Madarek — مدارِك**, DECI education and recognition, certificates, and contact links.
 
 ## Features
 
 - **Project portfolio** with category filters and detailed project pages
-- **Madarek case study** with an Arabic RTL interface gallery
+- **Madarek software product page** with an Arabic RTL interface gallery
 - **DECI timeline** with Level 3, Level 4 completion, separate Level 4 nationwide recognition, and Level 5 progression
 - **Certificates** with previews and verification links
 - **GitHub pinned repositories** fetched from GitHub when the optional token is configured, with public REST and curated fallback data

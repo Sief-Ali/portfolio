@@ -2,7 +2,8 @@ export type ProjectCategory =
   | "Embedded Systems & Robotics"
   | "Backend & Systems"
   | "Web Applications"
-  | "Product Engineering";
+  | "Product Engineering"
+  | "Software Products";
 
 export type ProjectStatus =
   | "Completed"
@@ -16,7 +17,7 @@ export interface Project {
   tagline: string;
   description: string;
   category: ProjectCategory;
-  githubUrl: string;
+  githubUrl?: string;
   demoUrl?: string;
   npmUrl?: string;
   featured: boolean;

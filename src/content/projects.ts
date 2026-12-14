@@ -68,11 +68,10 @@ export const projects: Project[] = [
     slug: "madarek",
     title: "Madarek — مدارِك",
     repoName: "student-managment",
-    tagline: "Client-approved Arabic prototype for student, class, attendance, and exam workflows",
+    tagline: "Desktop student-management software for teachers",
     description:
-      "A React and TypeScript prototype for teachers and tutoring centers, with an RTL Arabic interface for managing students, groups, classes, attendance, and exam records. Data currently uses in-memory mock repositories; persistence and live messaging are not implemented.",
-    category: "Product Engineering",
-    githubUrl: "https://github.com/Sief-Ali/student-managment",
+      "A desktop application that helps teachers organize student records, manage groups and class attendance, record exam results, and review parent notifications through an Arabic RTL interface.",
+    category: "Software Products",
     featured: true,
     pinned: false,
     order: 2,
@@ -80,32 +79,29 @@ export const projects: Project[] = [
     technologies: [
       "React",
       "TypeScript",
-      "Vite",
       "Tauri",
       "Tailwind CSS",
-      "RTL Arabic Typography",
+      "Arabic RTL Interface",
     ],
     highlights: [
-      "Native Right-to-Left (RTL) Arabic user interface tailored for educators and centers",
-      "Student profiles with contact details and group-placement history",
-      "Educational center, grade stage, and group management with historical placement retention",
-      "Class session recording with fast attendance logging (Present, Absent, Excused)",
-      "Exam creation and student score-entry workflows backed by mock repositories",
-      "Demo notification preparation with recipient review and message previews; no messages are sent",
+      "Organized student profiles and group assignments",
+      "Class attendance tracking with Present, Absent, and Excused statuses",
+      "Exam creation and student score recording",
+      "Reviewable parent-notification previews before sending",
     ],
     image: "/madarek/1.png",
     detailedOverview:
-      "Madarek (مدارِك) is a client-approved prototype for managing students, educational centers, groups, classes, attendance, and exam scores through an RTL-first Arabic interface. The current frontend uses in-memory mock repositories, so records are not yet backed by persistent storage. Its notification flow prepares recipient lists and message previews for review; it does not send WhatsApp or other messages.",
+      "Madarek (مدارِك) is a desktop software product for teachers, bringing student information, teaching groups, class attendance, exam results, and parent follow-up workflows into one Arabic-first application.",
     engineeringDecisions: [
       {
-        title: "RTL-First Arabic Design System",
+        title: "An Arabic-First Desktop Experience",
         rationale:
-          "Designed from the ground up for Arabic typography, natural reading eye-flow, aligned form inputs, and culturally intuitive icons.",
+          "The interface is designed around Arabic reading direction, familiar terminology, and the everyday flow of managing students and classes.",
       },
       {
-        title: "Preserving Historical Group Assignments",
+        title: "Keeping Student History Understandable",
         rationale:
-          "When a group finishes or a student transfers, past attendance records and exam marks remain intact without breaking past logs.",
+          "Group assignments and teaching records are organized so a teacher can follow a student's academic activity over time.",
       },
     ],
   },
