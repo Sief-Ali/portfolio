@@ -21,8 +21,6 @@ import { getPinnedProjects } from "@/lib/github";
 import { SectionHeading } from "@/components/SectionHeading";
 import { CategoryBadge } from "@/components/CategoryBadge";
 import { CertificateCard } from "@/components/CertificateCard";
-import "@vercel/analytics"
-import { Analytics } from "@vercel/analytics/next";
 
 export const revalidate = 3600; // revalidate GitHub integration every hour
 
@@ -491,7 +489,6 @@ export default async function HomePage() {
           </div>
         </section>
       </div>
-      <Analytics />
     </>
   );
 }
