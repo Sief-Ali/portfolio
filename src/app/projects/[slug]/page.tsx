@@ -37,6 +37,14 @@ export async function generateMetadata({
   return {
     title: `${project.title} — Technical Architecture`,
     description: project.description,
+    alternates: {
+      canonical: `/projects/${project.slug}`,
+    },
+    openGraph: {
+      title: `${project.title} — Sief Ali`,
+      description: project.description,
+      url: `/projects/${project.slug}`,
+    },
   };
 }
 
