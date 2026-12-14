@@ -31,7 +31,7 @@ export function ProjectCard({ project, liveStars }: ProjectCardProps) {
                 {starsCount}
               </span>
             )}
-            <a
+            {project.githubUrl && <a
               href={project.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -39,7 +39,7 @@ export function ProjectCard({ project, liveStars }: ProjectCardProps) {
               aria-label={`View ${project.title} on GitHub`}
             >
               <GithubIcon className="w-4 h-4" />
-            </a>
+            </a>}
           </div>
         </div>
 
