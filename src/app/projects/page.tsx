@@ -8,7 +8,16 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Projects — Embedded Systems, Backend & Web",
   description:
-    "Explore projects built by Sief Ali across embedded systems, FreeRTOS, ATmega32, Node.js backend architecture, and Next.js full-stack products.",
+    "Explore projects built by Sief Ali, a high school student developer, across embedded systems, FreeRTOS, ATmega32, Node.js backend architecture, and Next.js full-stack products.",
+  alternates: {
+    canonical: "/projects",
+  },
+  openGraph: {
+    title: "Projects — Sief Ali",
+    description:
+      "Embedded systems, backend architecture, and full-stack software projects by Sief Ali.",
+    url: "/projects",
+  },
 };
 
 export const revalidate = 3600;
