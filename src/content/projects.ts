@@ -105,6 +105,7 @@ export const projects: Project[] = [
           "Group assignments and teaching records are organized so a teacher can follow a student's academic activity over time.",
       },
     ],
+  },
   {
     slug: "taskwarrior-web",
     title: "Taskwarrior Web",
