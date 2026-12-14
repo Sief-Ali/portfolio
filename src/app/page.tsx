@@ -364,7 +364,7 @@ export default async function HomePage() {
                     href="/projects/madarek"
                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold bg-emerald-500 hover:bg-emerald-400 text-zinc-950 transition-colors shadow-sm"
                   >
-                    <span>Explore Madarek Case Study & UI Previews</span>
+                    <span>Explore Madarek</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
