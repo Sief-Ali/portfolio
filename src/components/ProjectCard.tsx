@@ -122,7 +122,7 @@ export function ProjectCard({ project, liveStars }: ProjectCardProps) {
             href={isProduct ? "/projects/madarek" : `/projects/${project.slug}`}
             className="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition-colors"
           >
-            <span>{isProduct ? "View Product Case Study" : "View Architecture & Code"}</span>
+            <span>{isProduct ? "View Software Product" : "View Architecture & Code"}</span>
             <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
           </Link>
 
