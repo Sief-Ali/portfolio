@@ -119,7 +119,7 @@ export default function ContactPage() {
           <div className="space-y-1">
             <h4 className="font-semibold text-sm text-zinc-200">Location</h4>
             <p className="text-xs text-zinc-400">
-              Based in Cairo, Egypt. Open to technical collaborations, embedded systems discussions,
+              Based in Cairo, Egypt. Open to technical collaborations, embedded engineering discussions,
               and software development initiatives.
             </p>
           </div>
