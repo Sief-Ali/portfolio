@@ -2,7 +2,8 @@ export type ProjectCategory =
   | "Embedded Systems & Robotics"
   | "Backend & Systems"
   | "Web Applications"
-  | "Product Engineering";
+  | "Product Engineering"
+  | "Software Products";
 
 export type ProjectStatus =
   | "Completed"
