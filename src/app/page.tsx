@@ -314,7 +314,7 @@ export default async function HomePage() {
               <div className="space-y-4 max-w-xl">
                 <div className="flex items-center gap-2">
                   <span className="font-mono text-xs uppercase tracking-wider text-emerald-400 font-semibold">
-                    {"// 03. PRODUCT CASE STUDY"}
+                    {"// 03. Software Product"}
                   </span>
                   <span className="text-zinc-600">•</span>
                   <span className="text-xs font-mono bg-violet-950/60 text-violet-300 px-2.5 py-0.5 rounded-full border border-violet-800/50">
