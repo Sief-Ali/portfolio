@@ -17,7 +17,7 @@ export interface Project {
   tagline: string;
   description: string;
   category: ProjectCategory;
-  githubUrl: string;
+  githubUrl?: string;
   demoUrl?: string;
   npmUrl?: string;
   featured: boolean;
