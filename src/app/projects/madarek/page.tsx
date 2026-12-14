@@ -16,7 +16,13 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Madarek مدارِك — Student Management Software for Teachers",
   description:
-    "Madarek is a desktop student-management application for teachers, bringing student records, class attendance, exam results, and follow-up workflows into one Arabic-first experience.",
+    "Madarek is an Arabic-first desktop student-management application for teachers, combining student records, class attendance, exam results, and parent follow-up workflows.",
+  alternates: { canonical: "/projects/madarek" },
+  openGraph: {
+    title: "Madarek — Student Management Software for Teachers",
+    description: "An Arabic-first desktop application for student records, attendance, exams, and parent follow-up.",
+    url: "/projects/madarek",
+  },
 };
 
 const features = [

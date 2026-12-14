@@ -8,13 +8,20 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact — Sief Ali",
-  description: "Email Sief Ali or connect on GitHub and LinkedIn.",
+  description: "Contact Sief Ali about embedded systems, backend development, software projects, or technical collaboration. Find email, GitHub, and LinkedIn details.",
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    title: "Contact Sief Ali",
+    description: "Email and professional links for Sief Ali.",
+    url: "/contact",
+  },
 };
 
 export default function ContactPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-12">
       <SectionHeading
+        as="h1"
         number="// GET IN TOUCH"
         title="Contact & Online Presence"
         subtitle="Connect regarding embedded systems, backend architecture, open-source projects, or collaboration opportunities."

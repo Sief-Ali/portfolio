@@ -8,13 +8,20 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Education, Experience & Recognition",
   description:
-    "Honors, track progression, and verified certifications of Sief Ali: DECI Level 5, First Rank Nationwide Level 4, Ministerial Recognition, and TOFAS.",
+    "Explore Sief Ali's education, DECI Embedded Systems & Robotics track progression, First Rank Nationwide recognition, and verified certifications.",
+  alternates: { canonical: "/experience" },
+  openGraph: {
+    title: "Education & Recognition — Sief Ali",
+    description: "DECI track progression, national recognition, and verified certifications.",
+    url: "/experience",
+  },
 };
 
 export default function ExperiencePage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-16">
       <SectionHeading
+        as="h1"
         number="// HONORS & CREDENTIALS"
         title="Education, Experience & Recognition"
         subtitle="National competition rankings, engineering track milestones in DECI, and verified academic programming certifications."
