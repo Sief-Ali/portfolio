@@ -1,7 +1,7 @@
 export const profile = {
   name: "Sief Ali",
   tagline: "High School Student · Embedded Systems & Software",
-  location: "Egypt",
+  location: "Cairo, Egypt",
   avatarUrl: "/images/avatar.png",
   githubUsername: "Sief-Ali",
   githubUrl: "https://github.com/Sief-Ali",
