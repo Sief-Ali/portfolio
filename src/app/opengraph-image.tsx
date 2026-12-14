@@ -25,18 +25,19 @@ export default function OpenGraphImage() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: 16, color: "#6ee7b7", fontSize: 24 }}>
           <div style={{ width: 14, height: 14, borderRadius: 99, background: "#34d399" }} />
-          SIEF ALI · PORTFOLIO
+          <span>SIEF ALI · PORTFOLIO</span>
         </div>
+
         <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
-          <div style={{ fontSize: 66, fontWeight: 700, lineHeight: 1.08, letterSpacing: -2 }}>
-            From Microcontrollers
-            <br />
-            to Software Products
+          <div style={{ display: "flex", flexDirection: "column", fontSize: 66, fontWeight: 700, lineHeight: 1.08, letterSpacing: -2 }}>
+            <span>From Microcontrollers</span>
+            <span>to Software Products</span>
           </div>
-          <div style={{ fontSize: 27, color: "#a1a1aa" }}>
+          <div style={{ display: "flex", fontSize: 27, color: "#a1a1aa" }}>
             Student developer · Embedded systems · Backend · Full-stack
           </div>
         </div>
+
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 21, color: "#a1a1aa" }}>
           <span>Building across hardware and software</span>
           <span style={{ color: "#6ee7b7" }}>sief.is-a.dev</span>
