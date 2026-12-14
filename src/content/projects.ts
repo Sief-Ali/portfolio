@@ -72,7 +72,6 @@ export const projects: Project[] = [
     description:
       "A desktop application that helps teachers organize student records, manage groups and class attendance, record exam results, and review parent notifications through an Arabic RTL interface.",
     category: "Software Products",
-    githubUrl: "https://github.com/Sief-Ali/student-managment",
     featured: true,
     pinned: false,
     order: 2,
@@ -92,7 +91,7 @@ export const projects: Project[] = [
     ],
     image: "/madarek/1.png",
     detailedOverview:
-      "Madarek (مدارِك) is a desktop software product for teachers. It brings student information, teaching groups, class attendance, exam results, and parent follow-up workflows into one Arabic-first application. The current development preview uses in-memory data, so persistent storage is not yet implemented. Notification workflows currently prepare messages for review; they do not send messages.",
+      "Madarek (مدارِك) is a desktop software product for teachers, bringing student information, teaching groups, class attendance, exam results, and parent follow-up workflows into one Arabic-first application.",
     engineeringDecisions: [
       {
         title: "An Arabic-First Desktop Experience",
