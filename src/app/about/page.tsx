@@ -14,9 +14,15 @@ import { SectionHeading } from "@/components/SectionHeading";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Sief Ali — High School Student & Tech Enthusiast",
+  title: "About Sief Ali — Student Developer",
   description:
-    "Learn about Sief Ali, a high school student ambitious about technology, exploring embedded systems, backend development, and full-stack software through hands-on projects.",
+    "Learn about Sief Ali, a high school student ambitious about technology, exploring embedded systems, backend development, robotics, and full-stack software through hands-on projects.",
+  alternates: { canonical: "/about" },
+  openGraph: {
+    title: "About Sief Ali",
+    description: "A high school student ambitious about technology, building across hardware and software.",
+    url: "/about",
+  },
 };
 
 export default function AboutPage() {
