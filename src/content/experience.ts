@@ -50,20 +50,37 @@ export const recognitions: RecognitionItem[] = [
     id: "deci-level-5",
     title: "Embedded Systems & Robotics Track — DECI Level 5",
     organization: "Digital Egypt Cubs Initiative (DECI)",
-    period: "DECI Level 5 (Active)",
+    period: "September 2026",
     location: "Egypt",
     category: "Track & Education",
     summary:
-      "Advanced to the fifth and final level of DECI's engineering curriculum, continuing project work and study in embedded systems and robotics.",
+      "Completed the fifth and final level of the DECI Embedded Systems & Robotics track, finishing the initiative's five-level progression.",
     details: [
-      "Designed embedded projects including the Solar Panel Sun Tracker (SPST) and MetroExpress Ticket Machine.",
-      "Continued study in real-time systems, robotics, and embedded engineering.",
+      "Received the official Certificate of Completion for Level 5, Batch 4 (September 2026).",
+      "Completed the track's final stage in embedded systems and robotics.",
     ],
-    highlightBadge: "Level 5",
+    highlightBadge: "Final DECI Level — Completed",
   },
 ];
 
 export const certificates: CertificateRecord[] = [
+  {
+    id: "deci-level-5-cert",
+    title: "DECI Level 5 — Embedded Systems & Robotics",
+    issuer: "Digital Egypt Cubs Initiative (DECI)",
+    collaborationWith:
+      "Egypt's Ministry of Communications and Information Technology (MCIT); managed by eYouth",
+    issueDate: "September 2026",
+    imagePath: "/certificates/l5.jpg",
+    skills: [
+      "Embedded Systems",
+      "Robotics",
+      "Microcontrollers",
+      "DECI Level 5",
+    ],
+    description:
+      "Official Certificate of Completion for Batch 4 of DECI's Level 5 Embedded Systems and Robotics track. The scholarship was sponsored by Egypt's MCIT and managed by eYouth.",
+  },
   {
     id: "deci-first-rank-l4",
     title: "Certificate of Recognition — 1st Rank Nationwide in DECI Level 4",
