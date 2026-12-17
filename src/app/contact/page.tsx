@@ -89,26 +89,6 @@ export default function ContactPage() {
             </div>
           </a>
 
-          <a
-            href="https://www.npmjs.com/package/taskwarrior-adapter"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-6 rounded-xl border border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-zinc-900/90 transition-all flex flex-col justify-between group"
-          >
-            <div>
-              <div className="w-10 h-10 rounded-lg bg-zinc-950 border border-zinc-800 flex items-center justify-center text-red-400 mb-4 font-mono font-bold text-sm">
-                npm
-              </div>
-              <h3 className="font-semibold text-zinc-100 text-sm">npm Package Registry</h3>
-              <p className="text-xs text-zinc-400 mt-1">
-                Published packages including the typed `taskwarrior-adapter` Node.js library.
-              </p>
-            </div>
-            <div className="mt-4 pt-3 border-t border-zinc-800/80 flex items-center justify-between text-xs font-mono text-red-400">
-              <span>taskwarrior-adapter</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </div>
-          </a>
         </div>
 
         {/* Location & Context */}
