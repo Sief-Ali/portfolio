@@ -1,5 +1,5 @@
 import React from "react";
-import { MapPin, ExternalLink, Terminal, Mail } from "lucide-react";
+import { MapPin, ExternalLink, Mail } from "lucide-react";
 import { GithubIcon } from "@/components/GithubIcon";
 import { LinkedInIcon } from "@/components/LinkedInIcon";
 import { profile } from "@/content/profile";
@@ -105,25 +105,6 @@ export default function ContactPage() {
           </div>
         </div>
 
-        {/* Information Notice */}
-        <div className="p-5 rounded-xl border border-zinc-850 bg-zinc-950/60 text-xs text-zinc-400 space-y-1">
-          <div className="flex items-center gap-2 text-zinc-300 font-semibold">
-            <Terminal className="w-4 h-4 text-emerald-400" />
-            <span>Direct Outreach Notice</span>
-          </div>
-          <p className="leading-relaxed">
-            You can reach me by email or open an issue or start a repository discussion directly on
-            GitHub at{" "}
-            <a
-              href="https://github.com/Sief-Ali"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-400 hover:underline font-mono"
-            >
-              github.com/Sief-Ali
-            </a>
-            .
-          </p>
         </div>
       </div>
     </div>
