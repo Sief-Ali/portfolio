@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Education, Experience & Recognition",
   description:
-    "Explore Sief Ali's education, DECI Embedded Systems & Robotics track progression, First Rank Nationwide recognition, and verified certifications.",
+    "Explore Sief Ali's completed DECI Embedded Systems & Robotics track, First Rank Nationwide recognition, and academic certifications.",
   alternates: { canonical: "/experience" },
   openGraph: {
     title: "Education & Recognition — Sief Ali",
@@ -24,7 +24,7 @@ export default function ExperiencePage() {
         as="h1"
         number="// HONORS & CREDENTIALS"
         title="Education, Experience & Recognition"
-        subtitle="National competition rankings, engineering track milestones in DECI, and verified academic programming certifications."
+        subtitle="National competition rankings, completion of the DECI Embedded Systems & Robotics track, and academic programming certifications."
       />
 
       {/* Ministerial Recognition Feature Banner */}
@@ -72,7 +72,7 @@ export default function ExperiencePage() {
             Digital Egypt Cubs Initiative (DECI) Timeline
           </h3>
           <p className="text-xs text-zinc-400 mt-1">
-            Track progression through Egypt&apos;s leading national initiative for young engineers.
+            My progression through Egypt&apos;s national initiative for young engineers, culminating in its fifth and final level.
           </p>
         </div>
 
@@ -124,10 +124,10 @@ export default function ExperiencePage() {
       <section className="space-y-6">
         <div>
           <h3 className="text-xl font-bold text-zinc-100">
-            Verified Certifications
+            Certificates & Credentials
           </h3>
           <p className="text-xs text-zinc-400 mt-1">
-            Third-party academic credentials authenticated via official verification portals.
+            Official completion and recognition documents, with online verification links included where available.
           </p>
         </div>
 
@@ -145,9 +145,10 @@ export default function ExperiencePage() {
           <span>Documentation & Verification Policy</span>
         </div>
         <p className="leading-relaxed">
-          In alignment with strict content accuracy rules, only certificates with verified issuing
-          authority IDs and official digital verification links are rendered as verified credentials.
-          The ministerial honor is cited directly from official DECI competition records.
+          Certificate images are official document copies. Online verification links are included when the
+          issuing organization provides them; a document without a verification link is not presented
+          as digitally verified. The Level 4 nationwide recognition is listed separately from the DECI
+          level-completion certificates.
         </p>
       </section>
     </div>
