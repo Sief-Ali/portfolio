@@ -109,14 +109,14 @@ export default async function HomePage() {
 
             {/* Avatar and Terminal Identity Card */}
             <div className="shrink-0 flex flex-col items-center sm:items-start">
-              <div className="relative w-32 h-32 sm:w-40 sm:h-40 rounded-2xl overflow-hidden border-2 border-zinc-800 bg-zinc-900 shadow-xl">
+              <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-2xl overflow-hidden border-2 border-zinc-800 bg-zinc-900 shadow-xl">
                 <Image
                   src={profile.avatarUrl}
                   alt={profile.name}
                   fill
                   priority
                   className="object-cover"
-                  sizes="(max-width: 768px) 128px, 160px"
+                  sizes="(max-width: 768px) 256px, 320px"
                 />
               </div>
               <div className="mt-3 text-center sm:text-left">
