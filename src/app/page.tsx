@@ -47,7 +47,7 @@ export default async function HomePage() {
               <div className="flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-emerald-950/50 text-emerald-300 border border-emerald-800/60">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  DECI Track Completed
+                  DECI Level 5 Completed
                 </span>
                 <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-mono text-zinc-400 bg-zinc-900 border border-zinc-800">
                   <MapPin className="w-3 h-3 text-zinc-500" />
