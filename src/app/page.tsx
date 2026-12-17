@@ -29,7 +29,7 @@ export default async function HomePage() {
   const pinnedRepos = await getPinnedProjects();
   const madarekProject = projects.find((p) => p.slug === "madarek");
   const homeCertificates = certificates.filter((cert) =>
-    ["deci-level-3-cert", "tofas-js-3"].includes(cert.id)
+    ["deci-level-5-cert", "tofas-js-3"].includes(cert.id)
   );
 
   return (
@@ -47,7 +47,7 @@ export default async function HomePage() {
               <div className="flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-medium bg-emerald-950/50 text-emerald-300 border border-emerald-800/60">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  DECI Level 5 Candidate
+                  DECI Level 5 Completed
                 </span>
                 <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-mono text-zinc-400 bg-zinc-900 border border-zinc-800">
                   <MapPin className="w-3 h-3 text-zinc-500" />
@@ -109,14 +109,14 @@ export default async function HomePage() {
 
             {/* Avatar and Terminal Identity Card */}
             <div className="shrink-0 flex flex-col items-center sm:items-start">
-              <div className="relative w-32 h-32 sm:w-40 sm:h-40 rounded-2xl overflow-hidden border-2 border-zinc-800 bg-zinc-900 shadow-xl">
+              <div className="relative w-64 h-64 sm:w-80 sm:h-80 rounded-2xl overflow-hidden border-2 border-zinc-800 bg-zinc-900 shadow-xl">
                 <Image
                   src={profile.avatarUrl}
                   alt={profile.name}
                   fill
                   priority
                   className="object-cover"
-                  sizes="(max-width: 768px) 128px, 160px"
+                  sizes="(max-width: 768px) 256px, 320px"
                 />
               </div>
               <div className="mt-3 text-center sm:text-left">
@@ -437,7 +437,7 @@ export default async function HomePage() {
               </div>
             </div>
 
-            {/* Two Verified TOFAS Certificates */}
+            {/* Selected DECI Completion & Programming Certificates */}
             <div>
               <div className="mb-4">
                 <h4 className="text-sm font-semibold text-zinc-200">

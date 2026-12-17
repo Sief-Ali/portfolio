@@ -5,7 +5,7 @@ export const profile = {
   avatarUrl: "/images/avatar.png",
   githubUsername: "Sief-Ali",
   githubUrl: "https://github.com/Sief-Ali",
-  linkedInUrl: "https://www.linkedin.com/in/sief-ali-480968254/",
+  linkedInUrl: "https://linkedin.com/in/sief-ali",
   headline: "From Microcontrollers to Software Products",
   subheadline:
     "I'm Sief Ali, a high school student with big ambitions in tech. I explore embedded systems, backend development, and full-stack applications by building projects and learning how each layer works.",
@@ -15,7 +15,7 @@ export const profile = {
     paragraphs: [
       "I've written Embedded C for ATmega32 and worked with ESP32 development, building projects around peripherals, drivers, interrupts, timers, and state machines. Alongside that, I build software with TypeScript, Node.js, React, and Next.js, including APIs, developer tools, and user-facing applications.",
       "I care about understanding the responsibilities of each part of a system and keeping those boundaries clear. That applies whether I'm organizing firmware modules, building an API around an existing tool, or shaping the flow of a web application.",
-      "Alongside high school, I'm completing the DECI Embedded Systems & Robotics Engineering track and continuing to build and document projects across embedded and software development.",
+      "Alongside high school, I completed the DECI Embedded Systems & Robotics Engineering track through its fifth and final level. I continue to build and document projects across embedded and software development.",
     ],
   },
   focusAreas: [

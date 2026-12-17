@@ -1,5 +1,5 @@
 import React from "react";
-import { MapPin, ExternalLink, Terminal, Mail } from "lucide-react";
+import { MapPin, ExternalLink, Mail } from "lucide-react";
 import { GithubIcon } from "@/components/GithubIcon";
 import { LinkedInIcon } from "@/components/LinkedInIcon";
 import { profile } from "@/content/profile";
@@ -89,26 +89,6 @@ export default function ContactPage() {
             </div>
           </a>
 
-          <a
-            href="https://www.npmjs.com/package/taskwarrior-adapter"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-6 rounded-xl border border-zinc-800 bg-zinc-900/50 hover:border-zinc-700 hover:bg-zinc-900/90 transition-all flex flex-col justify-between group"
-          >
-            <div>
-              <div className="w-10 h-10 rounded-lg bg-zinc-950 border border-zinc-800 flex items-center justify-center text-red-400 mb-4 font-mono font-bold text-sm">
-                npm
-              </div>
-              <h3 className="font-semibold text-zinc-100 text-sm">npm Package Registry</h3>
-              <p className="text-xs text-zinc-400 mt-1">
-                Published packages including the typed `taskwarrior-adapter` Node.js library.
-              </p>
-            </div>
-            <div className="mt-4 pt-3 border-t border-zinc-800/80 flex items-center justify-between text-xs font-mono text-red-400">
-              <span>taskwarrior-adapter</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </div>
-          </a>
         </div>
 
         {/* Location & Context */}
@@ -123,27 +103,6 @@ export default function ContactPage() {
               and software development initiatives.
             </p>
           </div>
-        </div>
-
-        {/* Information Notice */}
-        <div className="p-5 rounded-xl border border-zinc-850 bg-zinc-950/60 text-xs text-zinc-400 space-y-1">
-          <div className="flex items-center gap-2 text-zinc-300 font-semibold">
-            <Terminal className="w-4 h-4 text-emerald-400" />
-            <span>Direct Outreach Notice</span>
-          </div>
-          <p className="leading-relaxed">
-            You can reach me by email or open an issue or start a repository discussion directly on
-            GitHub at{" "}
-            <a
-              href="https://github.com/Sief-Ali"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-400 hover:underline font-mono"
-            >
-              github.com/Sief-Ali
-            </a>
-            .
-          </p>
         </div>
       </div>
     </div>

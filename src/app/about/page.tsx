@@ -79,7 +79,7 @@ export default function AboutPage() {
           <div className="pt-3 border-t border-zinc-800 space-y-2 text-xs">
             <div className="flex justify-between text-zinc-400 font-mono">
               <span>Track:</span>
-              <span className="text-zinc-200">DECI Level 5</span>
+              <span className="text-zinc-200">Level 5 — Completed</span>
             </div>
             <div className="flex justify-between text-zinc-400 font-mono">
               <span>Nationwide:</span>

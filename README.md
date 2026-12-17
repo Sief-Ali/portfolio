@@ -2,7 +2,7 @@
 
 A personal portfolio showcasing my work across embedded systems, robotics, backend engineering, and full-stack applications.
 
-**Live site:** [sief.is-a.dev](https://sief.is-a.dev) · **GitHub:** [Sief-Ali](https://github.com/Sief-Ali) · **LinkedIn:** [sief-ali](https://www.linkedin.com/in/sief-ali-480968254/)
+**Live site:** [sief.is-a.dev](https://sief.is-a.dev) · **GitHub:** [Sief-Ali](https://github.com/Sief-Ali) · **LinkedIn:** [sief-ali](https://linkedin.com/in/sief-ali)
 
 ## About
 

@@ -8,7 +8,7 @@
 
 [![Email](https://img.shields.io/badge/Email-sief4136%40gmail.com-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sief4136@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Sief--Ali-181717?style=for-the-badge&logo=github)](https://github.com/Sief-Ali)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sief-ali-480968254/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sief-ali)
 
 </div>
 
@@ -83,6 +83,6 @@ A connected set of projects for Taskwarrior:
 
 <div align="center">
 
-📫 **For project questions or collaboration:** [sief4136@gmail.com](mailto:sief4136@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sief-ali-480968254/)
+📫 **For project questions or collaboration:** [sief4136@gmail.com](mailto:sief4136@gmail.com) · [LinkedIn](https://linkedin.com/in/sief-ali)
 
 </div>

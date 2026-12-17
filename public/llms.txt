@@ -4,7 +4,7 @@
 
 ## About
 
-This website is the personal portfolio of Sief Ali. It documents practical projects, technical interests, and learning across microcontroller firmware and software products. Sief is completing the Digital Egypt Cubs Initiative (DECI) Embedded Systems & Robotics track.
+This website is the personal portfolio of Sief Ali. It documents practical projects, technical interests, and learning across microcontroller firmware and software products. Sief has completed the Digital Egypt Cubs Initiative (DECI) Embedded Systems & Robotics track through its fifth and final level (Level 5, Batch 4, September 2026).
 
 The portfolio focuses on real project work and technical explanations. It does not present Sief as a professional engineer.
 
@@ -13,7 +13,7 @@ The portfolio focuses on real project work and technical explanations. It does n
 - [Home](https://sief.is-a.dev/): Introduction and featured work.
 - [Projects](https://sief.is-a.dev/projects): Index of embedded, backend, and software projects.
 - [About](https://sief.is-a.dev/about): Background, interests, and technical skills.
-- [Experience & Awards](https://sief.is-a.dev/experience): Education, initiative participation, and recognition.
+- [Experience & Awards](https://sief.is-a.dev/experience): DECI Level 5 completion, education, and recognition.
 - [Contact](https://sief.is-a.dev/contact): Public contact details and professional profiles.
 
 ## Project pages
