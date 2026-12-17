@@ -67,7 +67,7 @@ export function CertificateCard({ cert }: CertificateCardProps) {
           <div className="flex items-center justify-between gap-2 mb-3">
             <span className="inline-flex items-center gap-1 text-[11px] font-mono text-emerald-400 bg-emerald-950/40 border border-emerald-800/50 px-2 py-0.5 rounded-full font-medium">
               <CheckCircle2 aria-hidden="true" className="w-3 h-3" />
-              Verified Certificate
+              {cert.verificationUrl ? "Verified Certificate" : "Certificate Document"}
             </span>
             <span className="text-xs font-mono text-zinc-500">{cert.issueDate}</span>
           </div>
