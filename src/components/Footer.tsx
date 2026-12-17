@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Cpu, MapPin, Terminal } from "lucide-react";
 import { GithubIcon } from "@/components/GithubIcon";
 import { LinkedInIcon } from "@/components/LinkedInIcon";
+import { profile } from "@/content/profile";
 
 export function Footer() {
   return (
@@ -80,24 +81,13 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://www.linkedin.com/in/sief-ali-480968254/"
+                  href={profile.linkedInUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-zinc-400 hover:text-emerald-400 transition-colors"
                 >
                   <LinkedInIcon className="w-3.5 h-3.5" />
                   <span>LinkedIn</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.npmjs.com/package/taskwarrior-adapter"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-zinc-400 hover:text-emerald-400 transition-colors"
-                >
-                  <span className="font-mono text-[11px] text-red-400 font-bold">npm</span>
-                  <span>taskwarrior-adapter</span>
                 </a>
               </li>
               <li>
