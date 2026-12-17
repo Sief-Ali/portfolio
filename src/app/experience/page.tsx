@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/experience" },
   openGraph: {
     title: "Education & Recognition — Sief Ali",
-    description: "DECI track progression, national recognition, and verified certifications.",
+    description: "Completed DECI track, national recognition, and academic programming certificates.",
     url: "/experience",
   },
 };
@@ -120,7 +120,7 @@ export default function ExperiencePage() {
         </div>
       </section>
 
-      {/* Verified Certificates */}
+      {/* Certificates & Credentials */}
       <section className="space-y-6">
         <div>
           <h3 className="text-xl font-bold text-zinc-100">
