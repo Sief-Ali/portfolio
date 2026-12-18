@@ -253,11 +253,6 @@ export const projects: Project[] = [
       "Admin dashboard for book and author CRUD, user management, and role changes",
       "Server-side API proxy that keeps the API key out of browser requests and forwards the user's authentication token",
     ],
-    backend: {
-      runtime: "Next.js server runtime",
-      framework: "Next.js App Router",
-      protocols: ["REST", "Axios", "JWT"],
-    },
     detailedOverview:
       "Bookstore Frontend is a Next.js application that provides the browser interface for a separate bookstore REST API. Visitors can explore featured books and authors, search and paginate through the catalog, and open dedicated detail pages. Registered users can manage their profiles, while authorized administrators can manage books, authors, and user accounts. The frontend routes API traffic through a server-side proxy: it attaches the API key on the server and forwards the signed-in user's token as the x-auth-token header, keeping the API key out of client-side code.",
     engineeringDecisions: [
