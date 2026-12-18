@@ -224,6 +224,61 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "bookstore",
+    title: "Bookstore — Frontend",
+    repoName: "bookstore",
+    tagline: "Next.js storefront for discovering books and authors, with authenticated user and admin workflows",
+    description:
+      "A responsive bookstore frontend connected to a separate REST API, covering catalog discovery, book and author details, account management, and administrative operations.",
+    category: "Web Applications",
+    githubUrl: "https://github.com/Sief-Ali/bookstore",
+    featured: true,
+    pinned: false,
+    order: 5,
+    status: "In Active Development",
+    technologies: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Axios",
+      "pnpm",
+    ],
+    highlights: [
+      "Home page featuring selected books and authors",
+      "Paginated book and author discovery with debounced search",
+      "Dedicated book and author detail pages, including author book lists",
+      "Registration and login with a browser-stored session synchronized across tabs",
+      "Profile management for the authenticated user",
+      "Admin dashboard for book and author CRUD, user management, and role changes",
+      "Server-side API proxy that keeps the API key out of browser requests and forwards the user's authentication token",
+    ],
+    backend: {
+      runtime: "Next.js server runtime",
+      framework: "Next.js App Router",
+      protocols: ["REST", "Axios", "JWT"],
+    },
+    detailedOverview:
+      "Bookstore Frontend is a Next.js application that provides the browser interface for a separate bookstore REST API. Visitors can explore featured books and authors, search and paginate through the catalog, and open dedicated detail pages. Registered users can manage their profiles, while authorized administrators can manage books, authors, and user accounts. The frontend routes API traffic through a server-side proxy: it attaches the API key on the server and forwards the signed-in user's token as the x-auth-token header, keeping the API key out of client-side code.",
+    engineeringDecisions: [
+      {
+        title: "Server-Side API Key Isolation",
+        rationale:
+          "Browser requests target the app's /backend-api proxy. The server adds the x-api-key header before forwarding requests to the backend, so the API key does not need to be exposed to the browser.",
+      },
+      {
+        title: "Separate Frontend and Backend Responsibilities",
+        rationale:
+          "The Next.js application owns presentation, navigation, and client-side data workflows, while the separate REST API owns persistence and domain operations.",
+      },
+      {
+        title: "Session-Aware Data Loading",
+        rationale:
+          "Catalog hooks cache list and detail responses by query and session, while authentication state is synchronized across browser tabs.",
+      },
+    ],
+  },
+  {
     slug: "taskwarrior-web",
     title: "Taskwarrior Web",
     repoName: "taskwarrior-web",
@@ -234,7 +289,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-web",
     featured: true,
     pinned: true,
-    order: 5,
+    order: 6,
     status: "Completed",
     technologies: ["TypeScript", "Next.js", "React", "Tailwind CSS", "REST API", "Taskwarrior"],
     highlights: [
@@ -263,7 +318,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-api",
     featured: false,
     pinned: false,
-    order: 6,
+    order: 7,
     status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "Express", "REST API", "Taskwarrior"],
     highlights: [
@@ -293,7 +348,7 @@ export const projects: Project[] = [
     npmUrl: "https://www.npmjs.com/package/taskwarrior-adapter",
     featured: true,
     pinned: false,
-    order: 7,
+    order: 8,
     status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "npm Package", "Child Process", "Taskwarrior CLI"],
     highlights: [
@@ -322,7 +377,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/metro-express",
     featured: true,
     pinned: true,
-    order: 8,
+    order: 9,
     status: "Completed",
     technologies: [
       "Embedded C",
@@ -380,7 +435,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/sensor-robot",
     featured: true,
     pinned: true,
-    order: 9,
+    order: 10,
     status: "Completed",
     technologies: [
       "MicroPython",
