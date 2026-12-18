@@ -24,6 +24,7 @@ export interface Project {
   pinned: boolean;
   order: number;
   status: ProjectStatus;
+  tags?: string[];
   technologies: string[];
   highlights: string[];
   hardware?: {
