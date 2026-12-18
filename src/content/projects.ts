@@ -203,7 +203,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-api",
     featured: false,
     pinned: false,
-    order: 6,
+    order: 5,
     status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "Express", "REST API", "Taskwarrior"],
     highlights: [
@@ -233,7 +233,7 @@ export const projects: Project[] = [
     npmUrl: "https://www.npmjs.com/package/taskwarrior-adapter",
     featured: true,
     pinned: false,
-    order: 5,
+    order: 6,
     status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "npm Package", "Child Process", "Taskwarrior CLI"],
     highlights: [
@@ -262,7 +262,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/metro-express",
     featured: true,
     pinned: true,
-    order: 8,
+    order: 7,
     status: "Completed",
     technologies: [
       "Embedded C",
@@ -320,7 +320,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/sensor-robot",
     featured: true,
     pinned: true,
-    order: 7,
+    order: 8,
     status: "Completed",
     technologies: [
       "MicroPython",
