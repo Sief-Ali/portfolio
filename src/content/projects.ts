@@ -106,6 +106,66 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "study-tracker",
+    title: "Study Tracker",
+    repoName: "study-tracker",
+    tagline: "First Vibe Coded Project · Full-stack study planner and lesson progress tracker",
+    description:
+      "A responsive study workspace for organizing learning materials, lessons, activities, deadlines, and personal study tasks, with synchronized preferences and browser push reminders.",
+    category: "Web Applications",
+    githubUrl: "https://github.com/Sief-Ali/study-tracker",
+    featured: true,
+    pinned: false,
+    order: 3,
+    status: "In Active Development",
+    tags: ["Vibe Code", "Monorepo"],
+    technologies: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "Express 5",
+      "MongoDB",
+      "Mongoose",
+      "pnpm Workspaces",
+      "Vercel",
+      "Web Push",
+    ],
+    highlights: [
+      "Monorepo architecture with separate React frontend and Express API workspaces managed by pnpm",
+      "Study hierarchy for materials, units, lessons, and activities, with ownership and parent-child consistency checks",
+      "Study tasks with deadlines, priorities, and optional links to learning resources",
+      "Reusable lesson structures, saved templates, and synchronized account preferences",
+      "Browser push notifications for upcoming lessons and task deadlines",
+      "Access and refresh JWT authentication with hashed refresh-session records",
+    ],
+    backend: {
+      runtime: "Node.js",
+      framework: "Express 5",
+      database: "MongoDB with Mongoose",
+      protocols: ["REST", "JWT", "Web Push"],
+    },
+    detailedOverview:
+      "Study Tracker is a full-stack study planning workspace organized as a pnpm monorepo. The repository separates the React and TypeScript frontend under apps/web from the Express API under apps/api, while sharing root-level scripts and workspace configuration. The application helps users organize materials into units, lessons, and activities, track progress, manage deadlines and study tasks, and receive browser push reminders. The API uses MongoDB through Mongoose, validates input with Zod, hashes passwords with bcrypt, and supports short-lived access tokens with rotating refresh sessions.",
+    engineeringDecisions: [
+      {
+        title: "Workspace-Based Monorepo",
+        rationale:
+          "The frontend and API remain independently structured applications while sharing one repository, lockfile, dependency installation, and root-level development commands through pnpm workspaces.",
+      },
+      {
+        title: "Separate Frontend and API Responsibilities",
+        rationale:
+          "The React client communicates with an Express API rather than accessing persistence directly. The API separates routes, controllers, services, repositories, and models.",
+      },
+      {
+        title: "Refresh-Session Rotation",
+        rationale:
+          "Short-lived access tokens are paired with refresh sessions stored as hashes, allowing refresh credentials to be rotated without persisting raw tokens.",
+      },
+    ],
+  },
+  {
     slug: "bookstore-api",
     title: "Bookstore Backend API",
     repoName: "bookstore-backend",
@@ -116,7 +176,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/bookstore-backend",
     featured: true,
     pinned: true,
-    order: 3,
+    order: 4,
     status: "Completed",
     technologies: [
       "TypeScript",
@@ -174,7 +234,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-web",
     featured: true,
     pinned: true,
-    order: 4,
+    order: 5,
     status: "Completed",
     technologies: ["TypeScript", "Next.js", "React", "Tailwind CSS", "REST API", "Taskwarrior"],
     highlights: [
@@ -203,7 +263,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-api",
     featured: false,
     pinned: false,
-    order: 5,
+    order: 6,
     status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "Express", "REST API", "Taskwarrior"],
     highlights: [
@@ -233,7 +293,7 @@ export const projects: Project[] = [
     npmUrl: "https://www.npmjs.com/package/taskwarrior-adapter",
     featured: true,
     pinned: false,
-    order: 6,
+    order: 7,
     status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "npm Package", "Child Process", "Taskwarrior CLI"],
     highlights: [
@@ -262,7 +322,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/metro-express",
     featured: true,
     pinned: true,
-    order: 7,
+    order: 8,
     status: "Completed",
     technologies: [
       "Embedded C",
@@ -320,7 +380,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/sensor-robot",
     featured: true,
     pinned: true,
-    order: 8,
+    order: 9,
     status: "Completed",
     technologies: [
       "MicroPython",
