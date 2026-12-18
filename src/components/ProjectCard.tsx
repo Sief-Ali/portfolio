@@ -22,7 +22,17 @@ export function ProjectCard({ project, liveStars }: ProjectCardProps) {
       {/* Top Header */}
       <div>
         <div className="flex items-start justify-between gap-3 mb-3">
-          <CategoryBadge category={project.category} />
+          <div className="flex flex-wrap items-center gap-1.5">
+            <CategoryBadge category={project.category} />
+            {project.tags?.map((tag) => (
+              <span
+                key={tag}
+                className="rounded-full border border-violet-800/50 bg-violet-950/40 px-2 py-0.5 font-mono text-[10px] text-violet-300"
+              >
+                {tag}
+              </span>
+            ))}
+          </div>
 
           <div className="flex items-center gap-2">
             {starsCount !== undefined && starsCount > 0 && (

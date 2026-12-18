@@ -106,6 +106,124 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "study-tracker",
+    title: "Study Tracker",
+    repoName: "study-tracker",
+    tagline: "First Vibe Coded Project · Full-stack study planner and lesson progress tracker",
+    description:
+      "A responsive study workspace for organizing learning materials, lessons, activities, deadlines, and personal study tasks, with synchronized preferences and browser push reminders.",
+    category: "Web Applications",
+    githubUrl: "https://github.com/Sief-Ali/study-tracker",
+    featured: true,
+    pinned: false,
+    order: 3,
+    status: "In Active Development",
+    tags: ["Vibe Code", "Monorepo"],
+    technologies: [
+      "React 19",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "Express 5",
+      "MongoDB",
+      "Mongoose",
+      "pnpm Workspaces",
+      "Vercel",
+      "Web Push",
+    ],
+    highlights: [
+      "Monorepo architecture with separate React frontend and Express API workspaces managed by pnpm",
+      "Study hierarchy for materials, units, lessons, and activities, with ownership and parent-child consistency checks",
+      "Study tasks with deadlines, priorities, and optional links to learning resources",
+      "Reusable lesson structures, saved templates, and synchronized account preferences",
+      "Browser push notifications for upcoming lessons and task deadlines",
+      "Access and refresh JWT authentication with hashed refresh-session records",
+    ],
+    backend: {
+      runtime: "Node.js",
+      framework: "Express 5",
+      database: "MongoDB with Mongoose",
+      protocols: ["REST", "JWT", "Web Push"],
+    },
+    detailedOverview:
+      "Study Tracker is a full-stack study planning workspace organized as a pnpm monorepo. The repository separates the React and TypeScript frontend under apps/web from the Express API under apps/api, while sharing root-level scripts and workspace configuration. The application helps users organize materials into units, lessons, and activities, track progress, manage deadlines and study tasks, and receive browser push reminders. The API uses MongoDB through Mongoose, validates input with Zod, hashes passwords with bcrypt, and supports short-lived access tokens with rotating refresh sessions.",
+    engineeringDecisions: [
+      {
+        title: "Workspace-Based Monorepo",
+        rationale:
+          "The frontend and API remain independently structured applications while sharing one repository, lockfile, dependency installation, and root-level development commands through pnpm workspaces.",
+      },
+      {
+        title: "Separate Frontend and API Responsibilities",
+        rationale:
+          "The React client communicates with an Express API rather than accessing persistence directly. The API separates routes, controllers, services, repositories, and models.",
+      },
+      {
+        title: "Refresh-Session Rotation",
+        rationale:
+          "Short-lived access tokens are paired with refresh sessions stored as hashes, allowing refresh credentials to be rotated without persisting raw tokens.",
+      },
+    ],
+  },
+  {
+    slug: "bookstore-api",
+    title: "Bookstore Backend API",
+    repoName: "bookstore-backend",
+    tagline: "TypeScript REST API for managing books, authors, and user accounts",
+    description:
+      "An Express and MongoDB backend with JWT-based authentication, HTTP-only cookie sessions, API-key protection, and CRUD endpoints for a bookstore domain.",
+    category: "Backend & Systems",
+    githubUrl: "https://github.com/Sief-Ali/bookstore-backend",
+    featured: true,
+    pinned: true,
+    order: 4,
+    status: "Completed",
+    technologies: [
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "bcrypt",
+      "Joi",
+      "Swagger / OpenAPI",
+    ],
+    highlights: [
+      "REST endpoints for books and authors, including create, read, update, and delete operations",
+      "JWT authentication with an HTTP-only cookie and support for the x-auth-token header",
+      "API-key middleware protecting every API request through the x-api-key header",
+      "Password hashing with bcryptjs and request validation with Joi",
+      "MongoDB data models with populated author details in book responses",
+      "Swagger UI API reference served from /v1/api-docs",
+    ],
+    backend: {
+      runtime: "Node.js with TypeScript",
+      framework: "Express 4",
+      database: "MongoDB with Mongoose",
+      protocols: ["REST", "JWT", "HTTP-only cookies"],
+    },
+    detailedOverview:
+      "Bookstore Backend API is a TypeScript and Express service for a bookstore domain. It connects to MongoDB through Mongoose and exposes resources for books, authors, and users. Requests pass through an API-key check; protected resource routes additionally require a valid JWT supplied by the token cookie or the x-auth-token header. Registration and login hash passwords with bcryptjs and issue JWTs. The project includes request validation and a Swagger UI reference.",
+    engineeringDecisions: [
+      {
+        title: "Layered Request Protection",
+        rationale:
+          "A shared API-key middleware is applied before route handling, while JWT authentication is applied to the protected resource routers. This separates application-level access from user identity.",
+      },
+      {
+        title: "Cookie and Header Token Support",
+        rationale:
+          "The authentication middleware accepts a JWT from an HTTP-only token cookie or the x-auth-token request header, allowing browser and non-browser clients to authenticate.",
+      },
+      {
+        title: "Relational References in MongoDB",
+        rationale:
+          "Books store an author reference and populate selected author fields in book responses, keeping author records reusable instead of duplicating their details in every book.",
+      },
+    ],
+  },
+  {
     slug: "taskwarrior-web",
     title: "Taskwarrior Web",
     repoName: "taskwarrior-web",
@@ -116,7 +234,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-web",
     featured: true,
     pinned: true,
-    order: 3,
+    order: 5,
     status: "Completed",
     technologies: ["TypeScript", "Next.js", "React", "Tailwind CSS", "REST API", "Taskwarrior"],
     highlights: [
@@ -145,7 +263,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-api",
     featured: false,
     pinned: false,
-    order: 4,
+    order: 6,
     status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "Express", "REST API", "Taskwarrior"],
     highlights: [
@@ -175,7 +293,7 @@ export const projects: Project[] = [
     npmUrl: "https://www.npmjs.com/package/taskwarrior-adapter",
     featured: true,
     pinned: false,
-    order: 5,
+    order: 7,
     status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "npm Package", "Child Process", "Taskwarrior CLI"],
     highlights: [
@@ -204,7 +322,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/metro-express",
     featured: true,
     pinned: true,
-    order: 6,
+    order: 8,
     status: "Completed",
     technologies: [
       "Embedded C",
@@ -262,7 +380,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/sensor-robot",
     featured: true,
     pinned: true,
-    order: 7,
+    order: 9,
     status: "Completed",
     technologies: [
       "MicroPython",

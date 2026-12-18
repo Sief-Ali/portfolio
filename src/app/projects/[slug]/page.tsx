@@ -81,6 +81,14 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
       <section className="space-y-4">
         <div className="flex flex-wrap items-center gap-2">
           <CategoryBadge category={project.category} />
+          {project.tags?.map((tag) => (
+            <span
+              key={tag}
+              className="rounded-full border border-violet-800/50 bg-violet-950/40 px-2.5 py-0.5 font-mono text-xs text-violet-300"
+            >
+              {tag}
+            </span>
+          ))}
           <span
             className={`font-mono text-xs px-2.5 py-0.5 rounded-full border ${
               project.status === "Completed"
