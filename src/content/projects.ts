@@ -106,6 +106,64 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "bookstore-api",
+    title: "Bookstore Backend API",
+    repoName: "bookstore-backend",
+    tagline: "TypeScript REST API for managing books, authors, and user accounts",
+    description:
+      "An Express and MongoDB backend with JWT-based authentication, HTTP-only cookie sessions, API-key protection, and CRUD endpoints for a bookstore domain.",
+    category: "Backend & Systems",
+    githubUrl: "https://github.com/Sief-Ali/bookstore-backend",
+    featured: true,
+    pinned: true,
+    order: 3,
+    status: "Completed",
+    technologies: [
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "bcrypt",
+      "Joi",
+      "Swagger / OpenAPI",
+    ],
+    highlights: [
+      "REST endpoints for books and authors, including create, read, update, and delete operations",
+      "JWT authentication with an HTTP-only cookie and support for the x-auth-token header",
+      "API-key middleware protecting every API request through the x-api-key header",
+      "Password hashing with bcryptjs and request validation with Joi",
+      "MongoDB data models with populated author details in book responses",
+      "Swagger UI API reference served from /v1/api-docs",
+    ],
+    backend: {
+      runtime: "Node.js with TypeScript",
+      framework: "Express 4",
+      database: "MongoDB with Mongoose",
+      protocols: ["REST", "JWT", "HTTP-only cookies"],
+    },
+    detailedOverview:
+      "Bookstore Backend API is a TypeScript and Express service for a bookstore domain. It connects to MongoDB through Mongoose and exposes resources for books, authors, and users. Requests pass through an API-key check; protected resource routes additionally require a valid JWT supplied by the token cookie or the x-auth-token header. Registration and login hash passwords with bcryptjs and issue JWTs. The project includes request validation and a Swagger UI reference.",
+    engineeringDecisions: [
+      {
+        title: "Layered Request Protection",
+        rationale:
+          "A shared API-key middleware is applied before route handling, while JWT authentication is applied to the protected resource routers. This separates application-level access from user identity.",
+      },
+      {
+        title: "Cookie and Header Token Support",
+        rationale:
+          "The authentication middleware accepts a JWT from an HTTP-only token cookie or the x-auth-token request header, allowing browser and non-browser clients to authenticate.",
+      },
+      {
+        title: "Relational References in MongoDB",
+        rationale:
+          "Books store an author reference and populate selected author fields in book responses, keeping author records reusable instead of duplicating their details in every book.",
+      },
+    ],
+  },
+  {
     slug: "taskwarrior-web",
     title: "Taskwarrior Web",
     repoName: "taskwarrior-web",
@@ -116,7 +174,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-web",
     featured: true,
     pinned: true,
-    order: 3,
+    order: 4,
     status: "Completed",
     technologies: ["TypeScript", "Next.js", "React", "Tailwind CSS", "REST API", "Taskwarrior"],
     highlights: [
@@ -145,7 +203,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/taskwarrior-api",
     featured: false,
     pinned: false,
-    order: 4,
+    order: 6,
     status: "In Active Development",
     technologies: ["TypeScript", "Node.js", "Express", "REST API", "Taskwarrior"],
     highlights: [
@@ -204,7 +262,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/Sief-Ali/metro-express",
     featured: true,
     pinned: true,
-    order: 6,
+    order: 8,
     status: "Completed",
     technologies: [
       "Embedded C",
