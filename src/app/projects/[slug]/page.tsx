@@ -15,6 +15,24 @@ import { projects } from "@/content/projects";
 import { CategoryBadge } from "@/components/CategoryBadge";
 import type { Metadata } from "next";
 
+const BOOKSTORE_SCREENSHOTS = [
+  {
+    title: "Home",
+    src: "https://raw.githubusercontent.com/Sief-Ali/bookstore/main/docs/screenshots/home.png",
+    alt: "Bookstore home page",
+  },
+  {
+    title: "Login",
+    src: "https://raw.githubusercontent.com/Sief-Ali/bookstore/main/docs/screenshots/login.png",
+    alt: "Bookstore login page",
+  },
+  {
+    title: "Book details",
+    src: "https://raw.githubusercontent.com/Sief-Ali/bookstore/main/docs/screenshots/book.png",
+    alt: "Book details page",
+  },
+];
+
 interface ProjectPageProps {
   params: Promise<{
     slug: string;
@@ -136,6 +154,39 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
           )}
         </div>
       </section>
+
+      {slug === "bookstore" && (
+        <section className="space-y-4">
+          <div>
+            <h2 className="text-xl font-bold text-zinc-100">App Preview</h2>
+            <p className="text-xs text-zinc-400 mt-1">
+              Screenshots from the Bookstore frontend.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {BOOKSTORE_SCREENSHOTS.map((screenshot) => (
+              <figure
+                key={screenshot.title}
+                className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950"
+              >
+                <div className="relative aspect-[16/10] w-full">
+                  <Image
+                    src={screenshot.src}
+                    alt={screenshot.alt}
+                    fill
+                    unoptimized
+                    className="object-contain p-2"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  />
+                </div>
+                <figcaption className="border-t border-zinc-800 px-4 py-3 text-sm font-medium text-zinc-200">
+                  {screenshot.title}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Circuit or Architectural Diagram if available */}
       {project.circuitImage && (
