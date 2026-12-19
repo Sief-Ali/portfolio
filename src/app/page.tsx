@@ -384,7 +384,7 @@ export default async function HomePage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/60 to-transparent pointer-events-none" />
                 <div className="absolute bottom-3 left-3 text-[11px] font-mono text-zinc-300 bg-zinc-900/90 px-2 py-0.5 rounded border border-zinc-800">
-                  Live App Preview
+                  App Preview
                 </div>
               </div>
             </div>
