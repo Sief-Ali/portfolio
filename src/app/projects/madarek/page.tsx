@@ -125,7 +125,7 @@ export default function MadarekProductPage() {
         <div className="flex items-end justify-between gap-4">
           <div>
             <p className="font-mono text-xs uppercase tracking-wider text-emerald-400 mb-1">
-              Product preview
+              App Preview
             </p>
             <h2 className="text-2xl font-bold text-zinc-100">Inside Madarek</h2>
           </div>
