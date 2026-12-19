@@ -45,6 +45,7 @@ I build across the stack, from microcontroller firmware and robotics to backend 
 | [**Madarek — مدارِك**](https://sief.is-a.dev/projects/madarek) | An Arabic-first desktop student-management app for teachers. |
 | [**Study Tracker**](https://github.com/Sief-Ali/study-tracker) | First vibe-coded project: a pnpm monorepo for a full-stack study planner and lesson tracker. |
 | [**Bookstore Backend API**](https://github.com/Sief-Ali/bookstore-backend) | A TypeScript, Express, and MongoDB REST API with JWT authentication and book/author management. |
+| [**Bookstore Frontend**](https://github.com/Sief-Ali/bookstore) | A Next.js and TypeScript interface for catalog discovery, user accounts, and bookstore administration. |
 | [**MetroExpress**](https://github.com/Sief-Ali/metro-express) | An ATmega32 railway ticket machine simulation. |
 | [**Sensor Robot**](https://github.com/Sief-Ali/sensor-robot) | An ESP32 robot with obstacle sensing and stepper motors. |
 
