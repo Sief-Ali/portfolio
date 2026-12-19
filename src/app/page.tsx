@@ -182,7 +182,7 @@ export default async function HomePage() {
               <SectionHeading
                 number="// 02. GITHUB REPOSITORIES"
                 title="Pinned Projects"
-                subtitle="Live repositories retrieved directly from my GitHub profile, showing projects across firmware, CLI tooling, and web applications."
+                subtitle="A curated selection of embedded, backend, and web projects, enriched with live GitHub repository details."
                 className="mb-0"
               />
             </div>
@@ -193,7 +193,7 @@ export default async function HomePage() {
                     pinnedRepos.some((p) => p.isLive) ? "bg-emerald-400" : "bg-amber-400"
                   }`}
                 />
-                {pinnedRepos.some((p) => p.isLive) ? "Live GitHub Synced" : "Curated Baseline"}
+                {pinnedRepos.some((p) => p.isLive) ? "GitHub Stats Synced" : "Curated Selection"}
               </span>
               <Link
                 href="/projects"
