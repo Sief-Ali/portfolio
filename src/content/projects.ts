@@ -233,7 +233,7 @@ export const projects: Project[] = [
     category: "Web Applications",
     githubUrl: "https://github.com/Sief-Ali/bookstore",
     featured: true,
-    pinned: false,
+    pinned: true,
     order: 5,
     status: "In Active Development",
     technologies: [
@@ -429,7 +429,7 @@ export const projects: Project[] = [
     category: "Embedded Systems & Robotics",
     githubUrl: "https://github.com/Sief-Ali/sensor-robot",
     featured: true,
-    pinned: true,
+    pinned: false,
     order: 10,
     status: "Completed",
     technologies: [
