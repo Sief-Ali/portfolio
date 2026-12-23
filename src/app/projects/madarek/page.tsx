@@ -112,7 +112,7 @@ export default function MadarekProductPage() {
 
         <div className="flex flex-wrap gap-3 pt-1">
           <Link
-            href="/contact"
+            href="https://madarek-edu.vercel.app/teacher-operations#request"
             className="inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-4 py-2.5 text-sm font-semibold text-zinc-950 hover:bg-emerald-400 transition-colors"
           >
             Product inquiry
@@ -229,7 +229,7 @@ export default function MadarekProductPage() {
           Explore other software
         </Link>
         <Link
-          href="/contact"
+          href="https://madarek-edu.vercel.app/teacher-operations#request"
           className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors"
         >
           Get in touch about Madarek
