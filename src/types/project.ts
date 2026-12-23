@@ -24,6 +24,10 @@ export interface Project {
   pinned: boolean;
   order: number;
   status: ProjectStatus;
+  brand?: {
+    name: string;
+    url: string;
+  };
   tags?: string[];
   technologies: string[];
   highlights: string[];
