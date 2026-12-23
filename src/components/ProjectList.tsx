@@ -16,6 +16,7 @@ const CATEGORIES: Array<"All" | ProjectCategory> = [
   "Backend & Systems",
   "Web Applications",
   "Product Engineering",
+  "Software Products",
 ];
 
 export function ProjectList({ initialProjects, pinnedRepos }: ProjectListProps) {
