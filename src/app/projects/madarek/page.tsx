@@ -245,7 +245,7 @@ export default function MadarekProductPage() {
           </div>
           <p className="text-sm text-zinc-400 leading-relaxed">
             Designed and developed with React, TypeScript, and Tauri. إدارة أعمال
-            المعلّم is one product within Madarek's broader education-focused
+            المعلّم is one product within Madarek&apos;s broader education-focused
             offering for teachers.
           </p>
           <div className="flex items-center gap-2 text-xs text-zinc-500">
