@@ -13,14 +13,17 @@ import {
 import { MadarekGallery } from "@/components/MadarekGallery";
 import type { Metadata } from "next";
 
+const MADAREK_URL = "https://madarek-edu.vercel.app";
+
 export const metadata: Metadata = {
-  title: "Madarek مدارِك — Student Management Software for Teachers",
+  title: "إدارة أعمال المعلّم — Madarek Product",
   description:
-    "Madarek is an Arabic-first desktop student-management application for teachers, combining student records, class attendance, exam results, and parent follow-up workflows.",
+    "إدارة أعمال المعلّم is Madarek's teacher-operations desktop product for student records, teaching groups, attendance, exams, and parent follow-up.",
   alternates: { canonical: "/projects/madarek" },
   openGraph: {
-    title: "Madarek — Student Management Software for Teachers",
-    description: "An Arabic-first desktop application for student records, attendance, exams, and parent follow-up.",
+    title: "إدارة أعمال المعلّم — A Madarek Product",
+    description:
+      "An Arabic-first desktop product within Madarek, an education-focused digital services business for teachers.",
     url: "/projects/madarek",
   },
 };
@@ -87,26 +90,34 @@ export default function MadarekProductPage() {
         </div>
 
         <div className="space-y-4">
-          <div className="flex flex-col sm:flex-row sm:items-baseline gap-2 sm:gap-5">
-            <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-zinc-100">
-              Madarek
-            </h1>
-            <span className="text-4xl sm:text-6xl font-bold text-emerald-400 font-arabic" dir="rtl">
-              مدارِك
-            </span>
-          </div>
-          <h2 className="text-xl sm:text-2xl font-semibold text-zinc-200">
-            Student Management Software for Teachers
+          <p className="font-mono text-xs uppercase tracking-wider text-violet-300">
+            A product by Madarek
+          </p>
+          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-zinc-100">
+            إدارة أعمال المعلّم
+          </h1>
+          <h2 className="text-lg sm:text-xl font-semibold text-zinc-300">
+            Teacher Operations Management
           </h2>
           <p className="text-base sm:text-lg text-zinc-300 max-w-3xl leading-relaxed">
-            A desktop application that brings student records, class attendance,
-            exam results, and everyday teaching follow-up into one clear,
-            Arabic-first workspace.
+            The student-management application is the teacher-operations product
+            within Madarek (مدارِك), an education-focused digital services business
+            for teachers. It brings student records, teaching groups, class
+            attendance, exam results, and parent follow-up into one Arabic-first
+            desktop workspace.
           </p>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-zinc-500">
-            <span>Developed and offered by Sief Ali</span>
+          <div className="flex flex-wrap items-center gap-2 text-xs text-zinc-500">
+            <span>Part of the Madarek product offering</span>
             <span aria-hidden="true">·</span>
-            <span>Part of an educational software portfolio</span>
+            <a
+              href={MADAREK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-violet-300 hover:text-violet-200"
+            >
+              Madarek website
+              <ArrowUpRight className="w-3 h-3" />
+            </a>
           </div>
         </div>
 
@@ -118,6 +129,15 @@ export default function MadarekProductPage() {
             Product inquiry
             <ArrowUpRight className="w-4 h-4" />
           </Link>
+          <a
+            href={MADAREK_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-lg border border-zinc-700 bg-zinc-900 px-4 py-2.5 text-sm font-semibold text-zinc-200 hover:border-zinc-500 hover:bg-zinc-800 transition-colors"
+          >
+            Visit Madarek
+            <ArrowUpRight className="w-4 h-4" />
+          </a>
         </div>
       </section>
 
@@ -127,7 +147,7 @@ export default function MadarekProductPage() {
             <p className="font-mono text-xs uppercase tracking-wider text-emerald-400 mb-1">
               App Preview
             </p>
-            <h2 className="text-2xl font-bold text-zinc-100">Inside Madarek</h2>
+            <h2 className="text-2xl font-bold text-zinc-100">Inside the product</h2>
           </div>
           <span className="hidden sm:block text-xs font-mono text-zinc-500">
             Application interface
@@ -145,8 +165,9 @@ export default function MadarekProductPage() {
             The essentials of student management, together.
           </h2>
           <p className="text-sm sm:text-base text-zinc-400 leading-relaxed">
-            Madarek gives teachers a consistent place to manage the information
-            and recurring tasks that come with teaching groups and classes.
+            إدارة أعمال المعلّم is designed around the recurring operational work
+            of individual teachers, from organizing student information to
+            following up on attendance and results.
           </p>
         </div>
 
@@ -191,11 +212,24 @@ export default function MadarekProductPage() {
             </div>
             <div className="flex justify-between gap-3">
               <dt className="text-zinc-500">Intended users</dt>
-              <dd className="text-zinc-200">Teachers</dd>
+              <dd className="text-zinc-200">Individual teachers</dd>
             </div>
             <div className="flex justify-between gap-3">
               <dt className="text-zinc-500">Interface</dt>
               <dd className="text-zinc-200">Arabic · RTL</dd>
+            </div>
+            <div className="flex justify-between gap-3">
+              <dt className="text-zinc-500">Product family</dt>
+              <dd className="text-zinc-200">
+                <a
+                  href={MADAREK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-violet-300 hover:text-violet-200"
+                >
+                  Madarek
+                </a>
+              </dd>
             </div>
             <div className="flex justify-between gap-3">
               <dt className="text-zinc-500">Status</dt>
@@ -210,13 +244,23 @@ export default function MadarekProductPage() {
             <h3 className="font-semibold text-sm">Product development</h3>
           </div>
           <p className="text-sm text-zinc-400 leading-relaxed">
-            Designed and developed by Sief Ali, using React, TypeScript, and
-            Tauri to deliver a focused desktop experience.
+            Designed and developed with React, TypeScript, and Tauri. إدارة أعمال
+            المعلّم is one product within Madarek&apos;s broader education-focused
+            offering for teachers.
           </p>
           <div className="flex items-center gap-2 text-xs text-zinc-500">
             <Languages className="w-3.5 h-3.5" />
             Arabic-first interface
           </div>
+          <a
+            href={MADAREK_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-xs font-medium text-violet-300 hover:text-violet-200"
+          >
+            Explore Madarek
+            <ArrowUpRight className="w-3 h-3" />
+          </a>
         </div>
       </section>
 
@@ -226,15 +270,15 @@ export default function MadarekProductPage() {
           className="inline-flex items-center gap-2 text-zinc-400 hover:text-white transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
-          Explore other software
+          Explore other projects
         </Link>
         <Link
           href="https://madarek-edu.vercel.app/teacher-operations#request"
           className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors"
         >
-          Get in touch about Madarek
+          Visit Madarek
           <ArrowUpRight className="w-4 h-4" />
-        </Link>
+        </a>
       </section>
     </main>
   );

@@ -16,7 +16,6 @@ import {
 import { GithubIcon } from "@/components/GithubIcon";
 import { profile } from "@/content/profile";
 import { certificates } from "@/content/experience";
-import { projects } from "@/content/projects";
 import { getPinnedProjects } from "@/lib/github";
 import { SectionHeading } from "@/components/SectionHeading";
 import { CategoryBadge } from "@/components/CategoryBadge";
@@ -27,7 +26,6 @@ export const revalidate = 3600; // revalidate GitHub integration every hour
 
 export default async function HomePage() {
   const pinnedRepos = await getPinnedProjects();
-  const madarekProject = projects.find((p) => p.slug === "madarek");
   const homeCertificates = certificates.filter((cert) =>
     ["deci-level-5-cert", "tofas-js-3"].includes(cert.id)
   );
@@ -310,86 +308,127 @@ export default async function HomePage() {
           </div>
         </section>
 
-        {/* SPECIAL PRODUCT SHOWCASE: MADAREK مدارِك */}
-        {madarekProject && (
-          <section className="relative rounded-2xl border border-zinc-800 bg-gradient-to-b from-zinc-900/80 to-zinc-950 p-6 sm:p-10 overflow-hidden">
-            <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
-              <div className="space-y-4 max-w-xl">
-                <div className="flex items-center gap-2">
-                  <span className="font-mono text-xs uppercase tracking-wider text-emerald-400 font-semibold">
-                    {"// 03. Software Product"}
-                  </span>
-                  <span className="text-zinc-600">•</span>
-                  <span className="text-xs font-mono bg-violet-950/60 text-violet-300 px-2.5 py-0.5 rounded-full border border-violet-800/50">
-                    Product Development
-                  </span>
-                </div>
+        {/* SOFTWARE PRODUCT: TEACHER OPERATIONS MANAGEMENT */}
+        <section className="relative rounded-2xl border border-zinc-800 bg-gradient-to-b from-zinc-900/80 to-zinc-950 p-6 sm:p-10 overflow-hidden">
+          <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+            <div className="space-y-4 max-w-xl">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="font-mono text-xs uppercase tracking-wider text-emerald-400 font-semibold">
+                  {"// 03. SOFTWARE PRODUCT"}
+                </span>
+                <span className="text-zinc-600">•</span>
+                <span className="text-xs font-mono bg-violet-950/60 text-violet-300 px-2.5 py-0.5 rounded-full border border-violet-800/50">
+                  A Product by Madarek
+                </span>
+              </div>
 
-                <div className="space-y-1">
-                  <h3 className="text-2xl sm:text-3xl font-bold text-zinc-100 flex items-center gap-3">
-                    <span>Madarek</span>
-                    <span className="text-emerald-400 font-arabic text-2xl" dir="rtl">
-                      مدارِك
-                    </span>
-                  </h3>
-                  <p className="text-sm font-mono text-zinc-400">
-                    Student Management Software for Teachers & Educational Centers
-                  </p>
-                </div>
-
-                <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
-                  An Arabic desktop & web application designed to solve student records,
-                  class attendance, exam grading, and notification review workflows for educators.
-                  Built with React, TypeScript, and native RTL typography.
+              <div className="space-y-1">
+                <h3 className="text-2xl sm:text-3xl font-bold text-zinc-100">
+                  <span className="font-arabic" dir="rtl">إدارة أعمال المعلّم</span>
+                </h3>
+                <p className="text-sm font-mono text-zinc-400">
+                  Teacher Operations Management
                 </p>
+                <a
+                  href="https://madarek-edu.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs text-zinc-500 hover:text-emerald-300 transition-colors"
+                >
+                  <span>Part of Madarek — مدارِك</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              </div>
 
-                <div className="grid grid-cols-2 gap-3 pt-2 text-xs text-zinc-400">
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                    <span>Student Group Placements</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                    <span>Class Attendance Tracking</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                    <span>Exam Results & Scores</span>
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
-                    <span>Operator Review Workflow</span>
-                  </div>
+              <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                An Arabic-first desktop application for individual teachers to manage student
+                records, teaching groups, attendance, exams, and parent follow-up. It is the
+                student-management product within Madarek, an education-focused software and
+                digital-services business for teachers.
+              </p>
+
+              <div className="grid grid-cols-2 gap-3 pt-2 text-xs text-zinc-400">
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span>Student & Group Management</span>
                 </div>
-
-                <div className="pt-4">
-                  <Link
-                    href="/projects/madarek"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold bg-emerald-500 hover:bg-emerald-400 text-zinc-950 transition-colors shadow-sm"
-                  >
-                    <span>Explore Madarek</span>
-                    <ArrowRight className="w-4 h-4" />
-                  </Link>
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span>Attendance Tracking</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span>Exam Results & Scores</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                  <span>Parent Follow-up</span>
                 </div>
               </div>
 
-              {/* Visual Thumbnail */}
-              <div className="w-full lg:w-96 shrink-0 relative aspect-[16/10] rounded-xl overflow-hidden border border-zinc-800 bg-zinc-950 shadow-2xl">
-                <Image
-                  src="/madarek/1.png"
-                  alt="Madarek Dashboard Preview"
-                  fill
-                  className="object-contain p-2"
-                  sizes="(max-width: 1024px) 100vw, 400px"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/60 to-transparent pointer-events-none" />
-                <div className="absolute bottom-3 left-3 text-[11px] font-mono text-zinc-300 bg-zinc-900/90 px-2 py-0.5 rounded border border-zinc-800">
-                  App Preview
+              <div className="pt-4">
+                <Link
+                  href="/projects/madarek"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold bg-emerald-500 hover:bg-emerald-400 text-zinc-950 transition-colors shadow-sm"
+                >
+                  <span>Explore Product</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
+            </div>
+
+            <div className="w-full lg:w-96 shrink-0 relative aspect-[16/10] rounded-xl overflow-hidden border border-zinc-800 bg-zinc-950 shadow-2xl">
+              <Image
+                src="/madarek/1.png"
+                alt="Teacher Operations Management dashboard preview"
+                fill
+                className="object-contain p-2"
+                sizes="(max-width: 1024px) 100vw, 400px"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/60 to-transparent pointer-events-none" />
+              <div className="absolute bottom-3 left-3 text-[11px] font-mono text-zinc-300 bg-zinc-900/90 px-2 py-0.5 rounded border border-zinc-800">
+                App Preview
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* MY BUSINESS: MADAREK */}
+        <section className="border-y border-zinc-800/80 py-5">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="flex items-center gap-3 min-w-0">
+              <img
+                src="https://madarek-edu.vercel.app/brand/madarek-logo-light-no-bg.png"
+                alt="Madarek logo"
+                className="h-11 w-11 shrink-0 object-contain"
+                loading="lazy"
+              />
+              <div className="space-y-1 min-w-0">
+                <p className="font-mono text-[10px] uppercase tracking-wider text-emerald-400">
+                  {"// MY BUSINESS"}
+                </p>
+                <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                  <h3 className="text-base font-semibold text-zinc-200">Madarek</h3>
+                  <span className="font-arabic text-sm text-zinc-400" dir="rtl">
+                    مدارِك
+                  </span>
+                  <span className="text-[11px] text-zinc-400">
+                    · A digital-services and software business I’m building for teachers
+                  </span>
                 </div>
               </div>
             </div>
-          </section>
-        )}
+            <a
+              href="https://madarek-edu.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 hover:text-emerald-300 transition-colors sm:shrink-0"
+            >
+              <span>Explore Madarek</span>
+              <ExternalLink className="w-3.5 h-3.5" />
+            </a>
+          </div>
+        </section>
 
         {/* EDUCATION, EXPERIENCE & RECOGNITION */}
         <section>

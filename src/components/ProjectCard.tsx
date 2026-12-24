@@ -64,6 +64,18 @@ export function ProjectCard({ project, liveStars }: ProjectCardProps) {
           {project.tagline}
         </p>
 
+        {project.brand && (
+          <a
+            href={project.brand.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-2 inline-flex items-center gap-1 text-[11px] font-medium text-violet-300 hover:text-violet-200 transition-colors"
+          >
+            <span>Part of {project.brand.name}</span>
+            <ExternalLink className="w-3 h-3" />
+          </a>
+        )}
+
         {/* Embedded or Backend Specific Callout */}
         {isEmbedded && project.hardware && (
           <div className="mt-3 p-2.5 rounded-lg bg-zinc-950/80 border border-amber-950/40 text-[11px] font-mono text-amber-300/90 flex items-start gap-2">
@@ -132,7 +144,7 @@ export function ProjectCard({ project, liveStars }: ProjectCardProps) {
             href={isProduct ? "/projects/madarek" : `/projects/${project.slug}`}
             className="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition-colors"
           >
-            <span>{isProduct ? "View Software Product" : "View Architecture & Code"}</span>
+            <span>{isProduct ? "View Product Details" : "View Architecture & Code"}</span>
             <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
           </Link>
 

@@ -66,16 +66,20 @@ export const projects: Project[] = [
   },
   {
     slug: "madarek",
-    title: "Madarek — مدارِك",
+    title: "إدارة أعمال المعلّم",
     repoName: "student-managment",
-    tagline: "Desktop student-management software for teachers",
+    tagline: "Teacher Operations Management · A product by Madarek",
     description:
-      "A desktop application that helps teachers organize student records, manage groups and class attendance, record exam results, and review parent notifications through an Arabic RTL interface.",
+      "An Arabic-first desktop application for individual teachers to manage student records, teaching groups, class attendance, exam results, and parent follow-up workflows. It is the current software product within Madarek.",
     category: "Software Products",
     featured: true,
     pinned: false,
     order: 2,
     status: "In Active Development",
+    brand: {
+      name: "Madarek — مدارِك",
+      url: "https://madarek-edu.vercel.app",
+    },
     technologies: [
       "React",
       "TypeScript",
@@ -84,14 +88,14 @@ export const projects: Project[] = [
       "Arabic RTL Interface",
     ],
     highlights: [
-      "Organized student profiles and group assignments",
+      "Student profiles and teaching-group assignments",
       "Class attendance tracking with Present, Absent, and Excused statuses",
       "Exam creation and student score recording",
       "Reviewable parent-notification previews before sending",
     ],
     image: "/madarek/1.png",
     detailedOverview:
-      "Madarek (مدارِك) is a desktop software product for teachers, bringing student information, teaching groups, class attendance, exam results, and parent follow-up workflows into one Arabic-first application.",
+      "إدارة أعمال المعلّم (Teacher Operations Management) is a desktop software product developed as part of Madarek (مدارِك), an education-focused digital services business for teachers. It gives individual teachers an Arabic-first workspace for student information, teaching groups, class attendance, exam results, and parent follow-up. The student-management application is the product's earlier description; إدارة أعمال المعلّم is its current identity within Madarek.",
     engineeringDecisions: [
       {
         title: "An Arabic-First Desktop Experience",
