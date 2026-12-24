@@ -393,28 +393,36 @@ export default async function HomePage() {
           </div>
         </section>
 
-        {/* MADAREK BUSINESS PRESENCE */}
+        {/* MY BUSINESS: MADAREK */}
         <section className="border-y border-zinc-800/80 py-5">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div className="space-y-1">
-              <p className="font-mono text-[10px] uppercase tracking-wider text-emerald-400">
-                {"// MADAREK — DIGITAL SERVICES"}
-              </p>
-              <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-                <h3 className="text-base font-semibold text-zinc-200">Madarek</h3>
-                <span className="font-arabic text-sm text-zinc-400" dir="rtl">
-                  مدارِك
-                </span>
-                <span className="text-[11px] text-zinc-400">
-                  · Digital services and software solutions for teachers, under one roof
-                </span>
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="flex items-center gap-3 min-w-0">
+              <img
+                src="https://madarek-edu.vercel.app/brand/madarek-logo-light-no-bg.png"
+                alt="Madarek logo"
+                className="h-11 w-11 shrink-0 object-contain"
+                loading="lazy"
+              />
+              <div className="space-y-1 min-w-0">
+                <p className="font-mono text-[10px] uppercase tracking-wider text-emerald-400">
+                  {"// MY BUSINESS"}
+                </p>
+                <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                  <h3 className="text-base font-semibold text-zinc-200">Madarek</h3>
+                  <span className="font-arabic text-sm text-zinc-400" dir="rtl">
+                    مدارِك
+                  </span>
+                  <span className="text-[11px] text-zinc-400">
+                    · A digital-services and software business I’m building for teachers
+                  </span>
+                </div>
               </div>
             </div>
             <a
               href="https://madarek-edu.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 hover:text-emerald-300 transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 hover:text-emerald-300 transition-colors sm:shrink-0"
             >
               <span>Explore Madarek</span>
               <ExternalLink className="w-3.5 h-3.5" />
