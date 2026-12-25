@@ -278,7 +278,7 @@ export default function MadarekProductPage() {
         >
           Visit Madarek
           <ArrowUpRight className="w-4 h-4" />
-        </a>
+        </Link>
       </section>
     </main>
   );
